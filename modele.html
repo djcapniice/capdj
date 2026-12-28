@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CAP DJ — le copilote du DJ</title>
-<meta name="description" content="CAP DJ, le copilote du DJ pour Mac, par DJ Cap Niice : le prochain morceau chargé sur la platine en un clic, et des points Cue calés à la mesure près. Gratuit.">
+<meta name="description" content="CAP DJ, le copilote du DJ pour Mac et Windows, par DJ Cap Niice : le prochain morceau chargé sur la platine en un clic, et des points Cue calés à la mesure près. Gratuit.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="CAP DJ — le copilote du DJ">
-<meta property="og:description" content="Le prochain morceau, chargé en un clic. Des points Cue calés à la mesure près. Gratuit, pour Mac.">
+<meta property="og:description" content="Le prochain morceau, chargé en un clic. Des points Cue calés à la mesure près. Gratuit, pour Mac et Windows.">
 <meta property="og:image" content="https://djcapniice.github.io/capdj/partage.png">
 <meta property="og:url" content="https://djcapniice.github.io/capdj/">
 <meta property="og:type" content="website">
@@ -49,7 +49,9 @@
   nav .liens a:hover { opacity: 1; text-decoration: none; }
   .cta { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 600; border-radius: 980px; background: var(--rose);
          box-shadow: 0 10px 36px rgba(255,55,95,.38); transition: transform .25s ease, box-shadow .25s ease, background .25s; }
+  .cta.second { background: rgba(255,255,255,.12); box-shadow: none; }
   .cta:hover { text-decoration: none; background: #ff4d71; transform: translateY(-2px); box-shadow: 0 16px 48px rgba(255,55,95,.55); }
+  .cta.second:hover { background: rgba(255,255,255,.2); box-shadow: none; }
   nav .langue { color: var(--gris); font-size: 12px; font-weight: 600; letter-spacing: .02em; padding: 6px 0; }
   nav .langue:hover { color: var(--blanc); text-decoration: none; }
   nav .cta { font-size: 12px; padding: 6px 14px; box-shadow: none; }
@@ -196,6 +198,10 @@
   .etape .n::after { content: "."; color: var(--rose); }
   .etape h3 { font-size: 20px; margin: 0 0 6px; letter-spacing: -0.015em; }
   .etape p { margin: 0; color: var(--gris); font-size: 15px; line-height: 1.45; }
+  .systeme { max-width: 1060px; margin: 64px auto 0; font-size: 28px; letter-spacing: -0.02em; }
+  .systeme { scroll-margin-top: 84px; }
+  .systeme + .etapes { margin-top: 22px; }
+  .systeme span { font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--rose); border: 1px solid rgba(255,55,95,.45); border-radius: 980px; padding: 4px 12px; margin-left: 8px; vertical-align: middle; }
   .remarque { max-width: 720px; margin: 34px auto 0; text-align: center; color: var(--faible); font-size: 14px; }
 
   /* Fin */
@@ -301,7 +307,7 @@
 <header class="hero">
   <div class="lueur" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="hero-texte">
-    <p class="surtitre apparait"><i></i>Gratuit · pour Mac · version bêta</p>
+    <p class="surtitre apparait"><i></i>Gratuit · Mac et Windows · version bêta</p>
     <h1 class="apparait d1"><span class="logo" aria-label="CAP DJ">{{SYMBOLE_ANIME}}<span class="mot"><b>CAP</b> <span>DJ</span></span></span></h1>
     <p class="slogan apparait d1">Le copilote <span class="rose">du DJ.</span></p>
     <p class="chapo apparait d2">Le <strong>prochain morceau</strong>, chargé sur la platine en un clic. Des <strong>points Cue</strong> calés à la mesure près. Juste à côté de votre logiciel DJ.</p>
@@ -310,9 +316,10 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
         Télécharger pour Mac
       </a>
+      <a class="cta second" href="https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip">Essayer sur Windows</a>
       <a class="lien" href="#copilote">Voir comment ça marche ›</a>
     </div>
-    <p class="petit apparait d3">par DJ Cap Niice · macOS 12 ou plus récent · Apple Silicon et Intel</p>
+    <p class="petit apparait d3">par DJ Cap Niice · macOS 12 ou plus récent, Apple Silicon et Intel · Windows 10 et 11, version d'essai</p>
   </div>
 
   <div class="platine apparait d3">
@@ -342,7 +349,7 @@
       <p class="chapo apparait d1">Avec Serato, CAP DJ suit ce que vous jouez. Avec un autre logiciel, dites-lui quel morceau joue. Il propose la suite, en accord avec la tonalité et le tempo. Il apprend de vos soirées : les enchaînements que vous aimez remontent en premier.</p>
       <ul class="avantages">
         <li class="apparait d1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="12" r="5"/><circle cx="18" cy="12" r="3"/></svg></span><span><b>Platines 1 et 2</b>Un clic, et le morceau se charge dans Serato.</span></li>
-        <li class="apparait d2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span><span><b>Il trouve votre musique tout seul</b>Serato, Traktor, VirtualDJ, Engine DJ, l'export de rekordbox, ou un simple dossier. Sur le Mac et les disques branchés.</span></li>
+        <li class="apparait d2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span><span><b>Il trouve votre musique tout seul</b>Serato, Traktor, VirtualDJ, Engine DJ, l'export de rekordbox, ou un simple dossier. Sur l'ordinateur et les disques branchés.</span></li>
         <li class="apparait d3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><span><b>À découvrir</b>Les titres en ligne de votre bibliothèque Serato jamais joués, proposés à part.</span></li>
       </ul>
     </div>
@@ -459,8 +466,9 @@
   <div class="centre">
     <p class="etiquette apparait">Installation</p>
     <h2 class="apparait">Prêt en <span class="rose">deux minutes.</span></h2>
-    <p class="chapo apparait d1">Gratuit, sans compte et sans abonnement. Votre musique et vos soirées restent sur votre Mac. CAP DJ ne va sur Internet que si vous cliquez sur « Vérifier les mises à jour ».</p>
+    <p class="chapo apparait d1">Gratuit, sans compte et sans abonnement. Votre musique et vos soirées restent sur votre ordinateur. CAP DJ ne va sur Internet que si vous cliquez sur « Vérifier les mises à jour ».</p>
   </div>
+  <h3 class="systeme apparait">Sur Mac</h3>
   <div class="etapes">
     <div class="etape apparait"><div class="n">1</div><h3>Téléchargez</h3><p>Ouvrez <b>CapDJ.dmg</b> et glissez CapDJ dans le dossier Applications.</p></div>
     <div class="etape apparait d1"><div class="n">2</div><h3>Ouvrez</h3><p>Lancez CapDJ. Si macOS dit qu'il ne peut pas vérifier l'app, cliquez sur « Terminé ».</p></div>
@@ -468,6 +476,15 @@
     <div class="etape apparait d3"><div class="n">4</div><h3>Jouez</h3><p>CapDJ analyse votre Mac et montre ce qu'il a trouvé. Avec Serato, cliquez sur « Autoriser » pour charger sur les platines.</p></div>
   </div>
   <p class="remarque apparait">CAP DJ n'est pas encore signé par Apple, d'où l'étape 3. Il faut macOS 12 ou plus récent. Charger sur les platines, suivre le morceau en cours et voir les points Cue demandent Serato DJ. CAP DJ parle français et anglais, selon la langue de votre Mac.</p>
+  <h3 class="systeme apparait" id="windows">Sur Windows <span>version d'essai</span></h3>
+  <div class="etapes">
+    <div class="etape apparait"><div class="n">1</div><h3>Téléchargez</h3><p>Clic droit sur <b>CapDJ-Windows.zip</b>, puis « Extraire tout ». Rangez le dossier CapDJ dans Documents.</p></div>
+    <div class="etape apparait d1"><div class="n">2</div><h3>Ouvrez</h3><p>Double-cliquez sur CapDJ. Si Windows vous prévient : « Informations complémentaires », puis « Exécuter quand même ».</p></div>
+    <div class="etape apparait d2"><div class="n">3</div><h3>Lancez Serato</h3><p>Normalement, pas en administrateur. CapDJ se place au-dessus et suit ce que vous jouez.</p></div>
+    <div class="etape apparait d3"><div class="n">4</div><h3>Essayez chez vous</h3><p>Pas encore en soirée : le chargement sur les platines reste à confirmer dans Serato sous Windows.</p></div>
+  </div>
+  <p class="remarque apparait">Cette première version pour Windows contient le copilote et vos bibliothèques. Les points Cue, la préécoute, l'énergie et la préparation de soirée sont pour l'instant sur Mac seulement. Il faut Windows 10 ou 11 en 64 bits.</p>
+  <div class="actions apparait"><a class="cta second" href="https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip">Télécharger l'essai pour Windows</a></div>
 </section>
 
 <section class="fin">
@@ -477,6 +494,7 @@
   <p class="chapo apparait d1">Fait par un DJ, pour les DJ.</p>
   <div class="actions apparait d2">
     <a class="cta" href="https://github.com/djcapniice/capdj/releases/latest/download/CapDJ.dmg">Télécharger pour Mac</a>
+    <a class="cta second" href="#windows">Essayer sur Windows</a>
     <a class="lien" href="https://github.com/djcapniice/capdj/releases">Toutes les versions ›</a>
   </div>
 </section>
@@ -484,7 +502,7 @@
 <footer>
   <div class="dedans">
     <span class="logo"><svg viewBox="{{VUE_EPAIS}}"><use href="#symbole-epais"/></svg><span class="mot"><b>CAP</b> <span>DJ</span></span></span>
-    <p>CAP DJ est un outil indépendant, compatible Serato DJ Pro. Il n'est ni affilié à Serato ni approuvé par Serato. Serato est une marque de Serato Limited. Traktor, VirtualDJ, Engine DJ et rekordbox appartiennent à leurs propriétaires respectifs, auxquels CAP DJ n'est pas lié non plus. Apple Music, Mac et macOS sont des marques d'Apple Inc. Les morceaux montrés sur cette page sont fictifs.</p>
+    <p>CAP DJ est un outil indépendant, compatible Serato DJ Pro. Il n'est ni affilié à Serato ni approuvé par Serato. Serato est une marque de Serato Limited. Traktor, VirtualDJ, Engine DJ et rekordbox appartiennent à leurs propriétaires respectifs, auxquels CAP DJ n'est pas lié non plus. Apple Music, Mac et macOS sont des marques d'Apple Inc. Windows est une marque de Microsoft. Les morceaux montrés sur cette page sont fictifs.</p>
     <p>CAP DJ © 2026 DJ Cap Niice. Gratuit pour un usage personnel.</p>
   </div>
 </footer>
@@ -492,6 +510,9 @@
 <script>
 (function () {
   var calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Un visiteur sous Windows n'a que faire d'un .dmg : le bouton du haut le mène à la version Windows.
+  if (/Windows/.test(navigator.userAgent)) document.querySelector('nav .cta').href = '#windows';
 
   // ---------- Apparitions au défilement ----------
   var blocs = document.querySelectorAll('.apparait, .tuile');

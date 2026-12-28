@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CAP DJ — the DJ's co-pilot</title>
-<meta name="description" content="CAP DJ, the DJ's co-pilot for Mac, by DJ Cap Niice: your next track on the deck in one click, and cue points set to the exact bar. Free.">
+<meta name="description" content="CAP DJ, the DJ's co-pilot for Mac and Windows, by DJ Cap Niice: your next track on the deck in one click, and cue points set to the exact bar. Free.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="CAP DJ — the DJ's co-pilot">
-<meta property="og:description" content="Your next track, loaded in one click. Cue points set to the exact bar. Free, for Mac.">
+<meta property="og:description" content="Your next track, loaded in one click. Cue points set to the exact bar. Free, for Mac and Windows.">
 <meta property="og:image" content="https://djcapniice.github.io/capdj/partage.png">
 <meta property="og:url" content="https://djcapniice.github.io/capdj/en/">
 <meta property="og:type" content="website">
@@ -49,7 +49,9 @@
   nav .liens a:hover { opacity: 1; text-decoration: none; }
   .cta { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 600; border-radius: 980px; background: var(--rose);
          box-shadow: 0 10px 36px rgba(255,55,95,.38); transition: transform .25s ease, box-shadow .25s ease, background .25s; }
+  .cta.second { background: rgba(255,255,255,.12); box-shadow: none; }
   .cta:hover { text-decoration: none; background: #ff4d71; transform: translateY(-2px); box-shadow: 0 16px 48px rgba(255,55,95,.55); }
+  .cta.second:hover { background: rgba(255,255,255,.2); box-shadow: none; }
   nav .langue { color: var(--gris); font-size: 12px; font-weight: 600; letter-spacing: .02em; padding: 6px 0; }
   nav .langue:hover { color: var(--blanc); text-decoration: none; }
   nav .cta { font-size: 12px; padding: 6px 14px; box-shadow: none; }
@@ -196,6 +198,10 @@
   .etape .n::after { content: "."; color: var(--rose); }
   .etape h3 { font-size: 20px; margin: 0 0 6px; letter-spacing: -0.015em; }
   .etape p { margin: 0; color: var(--gris); font-size: 15px; line-height: 1.45; }
+  .systeme { max-width: 1060px; margin: 64px auto 0; font-size: 28px; letter-spacing: -0.02em; }
+  .systeme { scroll-margin-top: 84px; }
+  .systeme + .etapes { margin-top: 22px; }
+  .systeme span { font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--rose); border: 1px solid rgba(255,55,95,.45); border-radius: 980px; padding: 4px 12px; margin-left: 8px; vertical-align: middle; }
   .remarque { max-width: 720px; margin: 34px auto 0; text-align: center; color: var(--faible); font-size: 14px; }
 
   /* Fin */
@@ -301,7 +307,7 @@
 <header class="hero">
   <div class="lueur" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="hero-texte">
-    <p class="surtitre apparait"><i></i>Free · for Mac · beta</p>
+    <p class="surtitre apparait"><i></i>Free · Mac and Windows · beta</p>
     <h1 class="apparait d1"><span class="logo" aria-label="CAP DJ"><svg viewBox="23.2 23.2 194.8 153.5" aria-hidden="true"><defs><mask id="masque-trace" maskUnits="userSpaceOnUse"><path class="trace-masque" d="M 153.62 55.00 L 152.45 53.65 L 151.25 52.32 L 150.01 51.02 L 148.74 49.75 L 147.43 48.52 L 146.10 47.32 L 144.73 46.16 L 143.34 45.03 L 141.91 43.94 L 140.46 42.88 L 138.99 41.86 L 137.48 40.88 L 135.95 39.94 L 134.40 39.04 L 132.83 38.18 L 131.23 37.35 L 129.62 36.57 L 127.98 35.84 L 126.33 35.14 L 124.66 34.49 L 122.97 33.88 L 121.27 33.31 L 119.55 32.79 L 117.82 32.31 L 116.08 31.87 L 114.33 31.48 L 112.57 31.14 L 110.80 30.84 L 109.02 30.58 L 107.24 30.38 L 105.45 30.21 L 103.66 30.10 L 101.87 30.02 L 100.08 30.00 L 98.28 30.02 L 96.49 30.09 L 94.70 30.20 L 92.91 30.36 L 91.13 30.56 L 89.35 30.81 L 87.58 31.11 L 85.82 31.45 L 84.07 31.84 L 82.33 32.27 L 80.60 32.74 L 78.88 33.26 L 77.17 33.83 L 75.49 34.43 L 73.81 35.08 L 72.16 35.78 L 70.52 36.51 L 68.90 37.29 L 67.31 38.10 L 65.73 38.96 L 64.18 39.86 L 62.65 40.80 L 61.14 41.78 L 59.66 42.79 L 58.21 43.84 L 56.78 44.93 L 55.39 46.06 L 54.02 47.22 L 52.68 48.42 L 51.37 49.65 L 50.10 50.91 L 48.86 52.20 L 47.65 53.53 L 46.48 54.89 L 45.34 56.27 L 44.23 57.69 L 43.17 59.13 L 42.14 60.60 L 41.15 62.10 L 40.20 63.62 L 39.28 65.17 L 38.41 66.73 L 37.58 68.32 L 36.79 69.93 L 36.04 71.56 L 35.33 73.21 L 34.66 74.88 L 34.04 76.56 L 33.46 78.26 L 32.93 79.97 L 32.43 81.70 L 31.99 83.44 L 31.59 85.18 L 31.23 86.94 L 30.92 88.71 L 30.65 90.48 L 30.43 92.27 L 30.25 94.05 L 30.12 95.84 L 30.04 97.63 L 30.00 99.43 L 30.01 101.22 L 30.06 103.02 L 30.17 104.81 L 30.31 106.60 L 30.50 108.38 L 30.74 110.16 L 31.02 111.93 L 31.35 113.69 L 31.73 115.45 L 32.14 117.19 L 32.61 118.93 L 33.11 120.65 L 33.67 122.36 L 34.26 124.05 L 34.90 125.73 L 35.58 127.39 L 36.30 129.03 L 37.07 130.65 L 37.87 132.25 L 38.72 133.84 L 39.61 135.40 L 40.54 136.93 L 41.50 138.44 L 42.51 139.93 L 43.55 141.39 L 44.63 142.83 L 45.74 144.23 L 46.90 145.61 L 48.08 146.95 L 49.30 148.27 L 50.56 149.55 L 51.84 150.80 L 53.16 152.02 L 54.51 153.20 L 55.89 154.35 L 57.30 155.46 L 58.73 156.54 L 60.19 157.58 L 61.68 158.58 L 63.20 159.54 L 64.74 160.47 L 66.30 161.35 L 67.88 162.20 L 69.49 163.00 L 71.11 163.76 L 72.75 164.48 L 74.42 165.16 L 76.09 165.79 L 77.79 166.38 L 79.50 166.93 L 81.22 167.43 L 82.95 167.89 L 84.70 168.31 L 86.46 168.68 L 88.22 169.00 L 89.99 169.28 L 91.77 169.51 L 93.56 169.70 L 95.35 169.85 L 97.14 169.94 L 98.93 169.99 L 100.73 170.00 L 102.52 169.95 L 104.31 169.87 L 106.10 169.73 L 107.86 169.52 L 109.54 169.21 L 111.16 168.80 L 112.71 168.29 L 114.19 167.70 L 115.62 167.03 L 116.99 166.29 L 118.30 165.47 L 119.57 164.59 L 120.78 163.65 L 121.95 162.66 L 123.08 161.62 L 124.16 160.54 L 125.21 159.42 L 126.23 158.27 L 127.21 157.10 L 128.17 155.91 L 129.10 154.70 L 130.00 153.49 L 130.89 152.27 L 131.76 151.06 L 132.62 149.85 L 133.47 148.66 L 134.31 147.49 L 135.14 146.34 L 135.97 145.23 L 136.80 144.15 L 137.64 143.11 L 138.48 142.12 L 139.33 141.19 L 140.19 140.31 L 141.07 139.50 L 141.97 138.76 L 142.89 138.09 L 143.83 137.51 L 144.80 137.01 L 145.80 136.60 L 146.83 136.30 L 147.90 136.09 L 149.00 136.00 L 149.89 136.02 L 150.74 136.10 L 151.57 136.22 L 152.37 136.38 L 153.15 136.58 L 153.91 136.82 L 154.64 137.09 L 155.35 137.40 L 156.04 137.74 L 156.72 138.10 L 157.38 138.49 L 158.02 138.90 L 158.65 139.33 L 159.26 139.78 L 159.86 140.25 L 160.46 140.72 L 161.04 141.20 L 161.62 141.70 L 162.19 142.19 L 162.75 142.69 L 163.31 143.18 L 163.87 143.68 L 164.43 144.16 L 164.98 144.64 L 165.54 145.11 L 166.10 145.56 L 166.67 146.00 L 167.24 146.41 L 167.82 146.81 L 168.41 147.18 L 169.00 147.52 L 169.61 147.84 L 170.23 148.12 L 170.86 148.37 L 171.50 148.58 L 172.17 148.76 L 172.85 148.89 L 173.54 148.97 L 174.26 149.01 L 175.00 149.00 L 175.89 148.99 L 176.76 148.95 L 177.61 148.89 L 178.45 148.81 L 179.27 148.70 L 180.07 148.58 L 180.86 148.45 L 181.64 148.30 L 182.40 148.14 L 183.15 147.96 L 183.89 147.78 L 184.62 147.59 L 185.34 147.40 L 186.05 147.20 L 186.75 147.00 L 187.45 146.80 L 188.14 146.60 L 188.82 146.41 L 189.51 146.22 L 190.19 146.04 L 190.86 145.86 L 191.54 145.70 L 192.21 145.55 L 192.89 145.42 L 193.56 145.30 L 194.24 145.19 L 194.93 145.11 L 195.61 145.05 L 196.30 145.01 L 197.00 145.00" pathLength="1" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1"/></mask></defs><g mask="url(#masque-trace)" fill="currentColor"><path d="M 157.60 51.58 L 156.39 50.17 L 155.09 48.74 L 153.76 47.34 L 152.39 45.98 L 150.99 44.66 L 149.55 43.37 L 148.09 42.12 L 146.59 40.90 L 145.06 39.73 L 143.50 38.60 L 141.91 37.50 L 140.29 36.45 L 138.65 35.43 L 136.98 34.47 L 135.29 33.54 L 133.58 32.66 L 131.84 31.82 L 130.08 31.02 L 128.30 30.28 L 126.51 29.57 L 124.69 28.92 L 122.86 28.31 L 121.02 27.74 L 119.16 27.23 L 117.29 26.76 L 115.40 26.34 L 113.51 25.97 L 111.61 25.65 L 109.70 25.38 L 107.78 25.15 L 105.86 24.98 L 103.94 24.85 L 102.01 24.78 L 100.08 24.75 L 98.15 24.77 L 96.23 24.84 L 94.30 24.97 L 92.38 25.14 L 90.46 25.36 L 88.55 25.63 L 86.65 25.94 L 84.76 26.31 L 82.87 26.73 L 81.00 27.19 L 79.14 27.70 L 77.29 28.26 L 75.46 28.86 L 73.65 29.52 L 71.85 30.21 L 70.07 30.96 L 68.31 31.75 L 66.57 32.58 L 64.85 33.46 L 63.16 34.38 L 61.49 35.35 L 59.85 36.36 L 58.23 37.41 L 56.64 38.50 L 55.07 39.63 L 53.54 40.80 L 52.04 42.01 L 50.57 43.26 L 49.13 44.55 L 47.73 45.87 L 46.36 47.23 L 45.02 48.62 L 43.72 50.05 L 42.46 51.50 L 41.24 53.00 L 40.05 54.52 L 38.91 56.07 L 37.80 57.65 L 36.73 59.26 L 35.71 60.89 L 34.73 62.55 L 33.79 64.24 L 32.90 65.95 L 32.05 67.68 L 31.24 69.43 L 30.48 71.20 L 29.76 72.99 L 29.09 74.80 L 28.47 76.63 L 27.90 78.47 L 27.37 80.33 L 26.89 82.19 L 26.45 84.07 L 26.07 85.96 L 25.74 87.86 L 25.45 89.77 L 25.21 91.69 L 25.02 93.61 L 24.88 95.53 L 24.79 97.46 L 24.75 99.38 L 24.76 101.31 L 24.82 103.24 L 24.93 105.17 L 25.08 107.09 L 25.29 109.01 L 25.55 110.92 L 25.85 112.82 L 26.20 114.72 L 26.61 116.61 L 27.06 118.48 L 27.55 120.35 L 28.10 122.20 L 28.69 124.03 L 29.33 125.85 L 30.02 127.66 L 30.75 129.44 L 31.53 131.21 L 32.35 132.95 L 33.21 134.67 L 34.13 136.37 L 35.08 138.05 L 36.08 139.70 L 37.11 141.33 L 38.19 142.93 L 39.32 144.50 L 40.48 146.04 L 41.68 147.55 L 42.91 149.03 L 44.19 150.47 L 45.50 151.89 L 46.85 153.27 L 48.23 154.61 L 49.65 155.92 L 51.10 157.19 L 52.58 158.43 L 54.09 159.62 L 55.64 160.78 L 57.21 161.90 L 58.81 162.98 L 60.44 164.01 L 62.09 165.00 L 63.77 165.95 L 65.47 166.86 L 67.20 167.72 L 68.94 168.54 L 70.71 169.32 L 72.50 170.04 L 74.30 170.73 L 76.12 171.36 L 77.96 171.95 L 79.81 172.49 L 81.68 172.98 L 83.55 173.43 L 85.44 173.83 L 87.34 174.18 L 89.24 174.48 L 91.16 174.73 L 93.07 174.93 L 95.00 175.08 L 96.92 175.19 L 98.85 175.24 L 100.78 175.25 L 102.71 175.20 L 104.63 175.11 L 106.61 174.96 L 108.65 174.71 L 110.67 174.34 L 112.62 173.84 L 114.49 173.23 L 116.28 172.52 L 117.99 171.72 L 119.63 170.82 L 121.19 169.86 L 122.67 168.82 L 124.09 167.73 L 125.43 166.59 L 126.71 165.41 L 127.93 164.20 L 129.09 162.96 L 130.20 161.70 L 131.27 160.43 L 132.29 159.15 L 133.28 157.88 L 134.23 156.61 L 135.14 155.35 L 136.03 154.11 L 136.85 152.86 L 137.66 151.65 L 138.44 150.47 L 139.21 149.34 L 139.97 148.26 L 140.71 147.23 L 141.43 146.26 L 142.15 145.35 L 142.85 144.52 L 143.54 143.77 L 144.21 143.09 L 144.87 142.50 L 145.51 141.99 L 146.12 141.56 L 146.72 141.20 L 147.31 140.92 L 147.90 140.71 L 148.51 140.55 L 149.16 140.46 L 149.64 140.45 L 150.25 140.46 L 150.84 140.51 L 151.41 140.59 L 151.97 140.69 L 152.52 140.83 L 153.07 141.00 L 153.61 141.19 L 154.16 141.42 L 154.70 141.67 L 155.24 141.95 L 155.79 142.26 L 156.34 142.59 L 156.89 142.95 L 157.44 143.33 L 158.00 143.74 L 158.56 144.15 L 159.12 144.59 L 159.69 145.04 L 160.27 145.50 L 160.85 145.97 L 161.44 146.44 L 162.04 146.92 L 162.65 147.40 L 163.27 147.87 L 163.91 148.34 L 164.56 148.80 L 165.23 149.25 L 165.93 149.68 L 166.64 150.09 L 167.38 150.48 L 168.14 150.84 L 168.93 151.17 L 169.75 151.45 L 170.59 151.69 L 171.46 151.89 L 172.35 152.02 L 173.27 152.10 L 174.20 152.12 L 175.05 152.07 L 175.98 152.03 L 176.93 151.95 L 177.87 151.85 L 178.78 151.73 L 179.66 151.59 L 180.53 151.42 L 181.37 151.25 L 182.20 151.05 L 183.00 150.85 L 183.78 150.63 L 184.55 150.41 L 185.30 150.18 L 186.04 149.95 L 186.75 149.72 L 187.46 149.48 L 188.15 149.25 L 188.83 149.02 L 189.49 148.80 L 190.15 148.59 L 190.80 148.38 L 191.44 148.18 L 192.07 148.00 L 192.69 147.83 L 193.31 147.67 L 193.93 147.53 L 194.54 147.40 L 195.15 147.30 L 195.77 147.21 L 196.38 147.14 L 197.04 147.10 L 196.96 142.90 L 196.22 142.88 L 195.46 142.89 L 194.70 142.93 L 193.94 142.99 L 193.20 143.07 L 192.46 143.16 L 191.73 143.28 L 191.01 143.41 L 190.29 143.55 L 189.57 143.70 L 188.86 143.85 L 188.15 144.02 L 187.45 144.18 L 186.74 144.35 L 186.04 144.52 L 185.34 144.68 L 184.64 144.84 L 183.93 145.00 L 183.22 145.15 L 182.51 145.29 L 181.80 145.42 L 181.08 145.54 L 180.35 145.65 L 179.62 145.74 L 178.87 145.82 L 178.12 145.88 L 177.36 145.92 L 176.59 145.95 L 175.80 145.95 L 174.95 145.93 L 174.32 145.90 L 173.82 145.84 L 173.34 145.75 L 172.87 145.63 L 172.42 145.48 L 171.97 145.29 L 171.52 145.08 L 171.08 144.84 L 170.63 144.57 L 170.17 144.26 L 169.71 143.93 L 169.25 143.57 L 168.78 143.19 L 168.30 142.77 L 167.81 142.34 L 167.32 141.88 L 166.81 141.40 L 166.30 140.91 L 165.77 140.40 L 165.23 139.87 L 164.68 139.34 L 164.11 138.80 L 163.52 138.25 L 162.91 137.70 L 162.29 137.16 L 161.63 136.61 L 160.95 136.07 L 160.25 135.54 L 159.51 135.03 L 158.74 134.53 L 157.93 134.06 L 157.09 133.61 L 156.21 133.19 L 155.29 132.81 L 154.34 132.46 L 153.34 132.17 L 152.31 131.92 L 151.24 131.73 L 150.13 131.60 L 148.84 131.54 L 147.28 131.63 L 145.76 131.89 L 144.28 132.28 L 142.87 132.81 L 141.54 133.46 L 140.27 134.20 L 139.07 135.02 L 137.93 135.91 L 136.85 136.86 L 135.81 137.85 L 134.81 138.89 L 133.84 139.97 L 132.90 141.07 L 131.97 142.20 L 131.07 143.34 L 130.17 144.50 L 129.28 145.67 L 128.39 146.84 L 127.49 148.00 L 126.64 149.19 L 125.78 150.37 L 124.91 151.53 L 124.04 152.66 L 123.15 153.77 L 122.25 154.85 L 121.33 155.88 L 120.40 156.88 L 119.44 157.83 L 118.47 158.73 L 117.48 159.57 L 116.46 160.36 L 115.42 161.08 L 114.35 161.75 L 113.25 162.35 L 112.11 162.89 L 110.93 163.36 L 109.70 163.75 L 108.41 164.08 L 107.07 164.33 L 105.59 164.51 L 103.99 164.63 L 102.33 164.71 L 100.67 164.75 L 99.01 164.74 L 97.35 164.70 L 95.69 164.61 L 94.04 164.48 L 92.39 164.30 L 90.74 164.08 L 89.10 163.83 L 87.47 163.53 L 85.85 163.18 L 84.23 162.80 L 82.63 162.38 L 81.04 161.91 L 79.45 161.40 L 77.89 160.86 L 76.33 160.27 L 74.80 159.64 L 73.28 158.98 L 71.77 158.27 L 70.29 157.53 L 68.83 156.75 L 67.38 155.93 L 65.96 155.08 L 64.56 154.19 L 63.18 153.26 L 61.83 152.30 L 60.50 151.31 L 59.20 150.28 L 57.92 149.21 L 56.67 148.12 L 55.45 146.99 L 54.26 145.84 L 53.11 144.65 L 51.98 143.43 L 50.88 142.19 L 49.81 140.91 L 48.78 139.61 L 47.78 138.29 L 46.82 136.94 L 45.89 135.56 L 45.00 134.16 L 44.14 132.74 L 43.32 131.30 L 42.53 129.84 L 41.79 128.35 L 41.08 126.85 L 40.41 125.33 L 39.78 123.80 L 39.19 122.25 L 38.64 120.68 L 38.13 119.10 L 37.66 117.51 L 37.23 115.90 L 36.85 114.29 L 36.50 112.67 L 36.20 111.03 L 35.94 109.40 L 35.72 107.75 L 35.54 106.10 L 35.40 104.45 L 35.31 102.79 L 35.26 101.13 L 35.25 99.47 L 35.29 97.81 L 35.36 96.15 L 35.48 94.50 L 35.65 92.85 L 35.85 91.20 L 36.10 89.56 L 36.39 87.92 L 36.72 86.30 L 37.09 84.68 L 37.50 83.07 L 37.96 81.47 L 38.45 79.89 L 38.99 78.32 L 39.56 76.76 L 40.18 75.22 L 40.83 73.70 L 41.53 72.19 L 42.26 70.70 L 43.03 69.23 L 43.84 67.78 L 44.68 66.35 L 45.56 64.94 L 46.48 63.56 L 47.43 62.20 L 48.42 60.86 L 49.44 59.55 L 50.49 58.27 L 51.58 57.02 L 52.69 55.79 L 53.84 54.59 L 55.02 53.42 L 56.23 52.29 L 57.47 51.18 L 58.73 50.10 L 60.02 49.06 L 61.34 48.06 L 62.69 47.08 L 64.06 46.14 L 65.45 45.24 L 66.86 44.37 L 68.30 43.54 L 69.76 42.75 L 71.24 41.99 L 72.73 41.27 L 74.25 40.59 L 75.78 39.95 L 77.32 39.35 L 78.89 38.79 L 80.46 38.27 L 82.05 37.79 L 83.65 37.35 L 85.26 36.95 L 86.88 36.59 L 88.51 36.28 L 90.15 36.00 L 91.79 35.77 L 93.44 35.58 L 95.10 35.44 L 96.75 35.33 L 98.41 35.27 L 100.07 35.25 L 101.73 35.27 L 103.39 35.34 L 105.05 35.45 L 106.70 35.60 L 108.35 35.79 L 109.99 36.03 L 111.63 36.30 L 113.25 36.62 L 114.88 36.98 L 116.49 37.38 L 118.09 37.83 L 119.67 38.31 L 121.25 38.84 L 122.81 39.40 L 124.35 40.00 L 125.88 40.65 L 127.40 41.33 L 128.89 42.05 L 130.37 42.81 L 131.82 43.61 L 133.26 44.44 L 134.67 45.31 L 136.06 46.22 L 137.43 47.16 L 138.77 48.14 L 140.09 49.15 L 141.38 50.19 L 142.64 51.27 L 143.87 52.38 L 145.08 53.52 L 146.26 54.69 L 147.40 55.89 L 148.52 57.12 L 149.64 58.43 Z"/><circle cx="153.62" cy="55.0" r="5.25"/><circle cx="197.0" cy="145.0" r="2.1"/></g><circle class="point" fill="#FF375F" cx="209.32" cy="143.5" r="7.2"/></svg><span class="mot"><b>CAP</b> <span>DJ</span></span></span></h1>
     <p class="slogan apparait d1">The DJ's <span class="rose">co-pilot.</span></p>
     <p class="chapo apparait d2">Your <strong>next track</strong>, on the deck in one click. <strong>Cue points</strong> set to the exact bar. Right next to your DJ software.</p>
@@ -310,9 +316,10 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
         Download for Mac
       </a>
+      <a class="cta second" href="https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip">Try it on Windows</a>
       <a class="lien" href="#copilote">See how it works ›</a>
     </div>
-    <p class="petit apparait d3">by DJ Cap Niice · macOS 12 or later · Apple silicon and Intel</p>
+    <p class="petit apparait d3">by DJ Cap Niice · macOS 12 or later, Apple silicon and Intel · Windows 10 and 11, trial version</p>
   </div>
 
   <div class="platine apparait d3">
@@ -342,7 +349,7 @@
       <p class="chapo apparait d1">With Serato, CAP DJ follows what you play. With other software, tell it which track is on. It suggests what's next, matched in key and tempo. It learns from your sets: the transitions you like come up first.</p>
       <ul class="avantages">
         <li class="apparait d1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="12" r="5"/><circle cx="18" cy="12" r="3"/></svg></span><span><b>Decks 1 and 2</b>One click, and the track loads in Serato.</span></li>
-        <li class="apparait d2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span><span><b>It finds your music by itself</b>Serato, Traktor, VirtualDJ, Engine DJ, a rekordbox export, or just a folder. On the Mac and on connected drives.</span></li>
+        <li class="apparait d2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span><span><b>It finds your music by itself</b>Serato, Traktor, VirtualDJ, Engine DJ, a rekordbox export, or just a folder. On your computer and on connected drives.</span></li>
         <li class="apparait d3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#ff375f" stroke-width="2" stroke-linecap="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><span><b>Discover</b>Streaming tracks in your Serato library that you've never played, suggested separately.</span></li>
       </ul>
     </div>
@@ -459,8 +466,9 @@
   <div class="centre">
     <p class="etiquette apparait">Install</p>
     <h2 class="apparait">Ready in <span class="rose">two minutes.</span></h2>
-    <p class="chapo apparait d1">Free, no account, no subscription. Your music and your sets stay on your Mac. CAP DJ only goes online when you click “Check for updates”.</p>
+    <p class="chapo apparait d1">Free, no account, no subscription. Your music and your sets stay on your computer. CAP DJ only goes online when you click “Check for updates”.</p>
   </div>
+  <h3 class="systeme apparait">On Mac</h3>
   <div class="etapes">
     <div class="etape apparait"><div class="n">1</div><h3>Download</h3><p>Open <b>CapDJ.dmg</b> and drag CapDJ to the Applications folder.</p></div>
     <div class="etape apparait d1"><div class="n">2</div><h3>Open</h3><p>Start CapDJ. If macOS says it can't verify the app, click “Done”.</p></div>
@@ -468,6 +476,15 @@
     <div class="etape apparait d3"><div class="n">4</div><h3>Play</h3><p>CapDJ scans your Mac and shows what it found. With Serato, click “Allow” to load onto the decks.</p></div>
   </div>
   <p class="remarque apparait">CAP DJ isn't signed with Apple yet, hence step 3. It needs macOS 12 or later. Loading onto decks, following the current track and seeing cue points require Serato DJ. CAP DJ speaks English and French, depending on your Mac's language.</p>
+  <h3 class="systeme apparait" id="windows">On Windows <span>trial version</span></h3>
+  <div class="etapes">
+    <div class="etape apparait"><div class="n">1</div><h3>Download</h3><p>Right-click <b>CapDJ-Windows.zip</b>, then “Extract All”. Keep the CapDJ folder in Documents.</p></div>
+    <div class="etape apparait d1"><div class="n">2</div><h3>Open</h3><p>Double-click CapDJ. If Windows warns you: “More info”, then “Run anyway”.</p></div>
+    <div class="etape apparait d2"><div class="n">3</div><h3>Start Serato</h3><p>The normal way, not as administrator. CapDJ sits on top and follows what you play.</p></div>
+    <div class="etape apparait d3"><div class="n">4</div><h3>Try it at home</h3><p>Not at a gig yet: loading onto the decks still has to be confirmed in Serato on Windows.</p></div>
+  </div>
+  <p class="remarque apparait">This first Windows version has the co-pilot and your libraries. Cue points, pre-listening, energy and set planning are Mac-only for now. It needs 64-bit Windows 10 or 11.</p>
+  <div class="actions apparait"><a class="cta second" href="https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip">Download the Windows trial</a></div>
 </section>
 
 <section class="fin">
@@ -477,6 +494,7 @@
   <p class="chapo apparait d1">Made by a DJ, for DJs.</p>
   <div class="actions apparait d2">
     <a class="cta" href="https://github.com/djcapniice/capdj/releases/latest/download/CapDJ.dmg">Download for Mac</a>
+    <a class="cta second" href="#windows">Try it on Windows</a>
     <a class="lien" href="https://github.com/djcapniice/capdj/releases">All versions ›</a>
   </div>
 </section>
@@ -484,7 +502,7 @@
 <footer>
   <div class="dedans">
     <span class="logo"><svg viewBox="20.0 20.0 203.3 160.0"><use href="#symbole-epais"/></svg><span class="mot"><b>CAP</b> <span>DJ</span></span></span>
-    <p>CAP DJ is an independent tool, compatible with Serato DJ Pro. It is neither affiliated with nor endorsed by Serato. Serato is a trademark of Serato Limited. Traktor, VirtualDJ, Engine DJ and rekordbox belong to their respective owners, with whom CAP DJ has no connection either. Apple Music, Mac and macOS are trademarks of Apple Inc. The tracks shown on this page are fictional.</p>
+    <p>CAP DJ is an independent tool, compatible with Serato DJ Pro. It is neither affiliated with nor endorsed by Serato. Serato is a trademark of Serato Limited. Traktor, VirtualDJ, Engine DJ and rekordbox belong to their respective owners, with whom CAP DJ has no connection either. Apple Music, Mac and macOS are trademarks of Apple Inc. Windows is a trademark of Microsoft. The tracks shown on this page are fictional.</p>
     <p>CAP DJ © 2026 DJ Cap Niice. Free for personal use.</p>
   </div>
 </footer>
@@ -492,6 +510,9 @@
 <script>
 (function () {
   var calme = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Un visiteur sous Windows n'a que faire d'un .dmg : le bouton du haut le mène à la version Windows.
+  if (/Windows/.test(navigator.userAgent)) document.querySelector('nav .cta').href = '#windows';
 
   // ---------- Apparitions au défilement ----------
   var blocs = document.querySelectorAll('.apparait, .tuile');
