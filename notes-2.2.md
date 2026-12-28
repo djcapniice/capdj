@@ -1,4 +1,9 @@
+*English notes below.*
+
 **CapDJ 2.2** fonctionne sur les Mac à partir de macOS 12, avec votre logiciel DJ et votre style de musique. Gratuit, version bêta.
+
+### En français et en anglais
+CapDJ suit la langue du Mac. Pour en changer : icône CAP DJ de la barre des menus › « Langue / Language ».
 
 ### Pour tous les styles, tous les contrôleurs
 - **L'énergie se règle sur votre bibliothèque.** 10, c'est ce que vous avez de plus vif, que vous jouiez de la techno, du rap ou du zouk.
@@ -29,9 +34,42 @@
 - **Traktor, VirtualDJ, Engine DJ, rekordbox** : bibliothèque, suggestions et soirées. Le morceau en cours se choisit à la main, et la suggestion se glisse dans le logiciel.
 
 ### Mettre à jour
-Quittez CapDJ (icône CAP DJ de la barre des menus › « Quitter CapDJ »), téléchargez **CapDJ.dmg** ci-dessous et glissez CapDJ dans Applications en remplaçant l'ancien. Vos réglages et vos Cue sont conservés.
+Quittez CapDJ (icône CAP DJ de la barre des menus › « Quitter CapDJ »), téléchargez **CapDJ.dmg** ci-dessous et glissez CapDJ dans Applications en remplaçant l'ancien. Vos réglages et vos Cue sont conservés. macOS redemande « Ouvrir quand même », comme à la première installation.
+
+Si une ancienne copie est encore ouverte, ou rangée dans un autre dossier Applications, CapDJ propose de la fermer et de la mettre à la Corbeille.
 
 ### Première installation
 Les étapes : https://djcapniice.github.io/capdj/
 
-Empreinte SHA-256 de CapDJ.dmg : `1bf0f264c86dce3ff388739ec9b69dc7303225d5f201877015b2e2f31c9cf773`
+Empreinte SHA-256 de CapDJ.dmg : `8c04322274ca1f0ea5532b9f9e75a94501312fa735896fd195b2c29fa4e103bb`
+
+---
+
+## English
+
+**CapDJ 2.2** runs on Macs with macOS 12 or later, with your DJ software and your style of music. Free, beta version.
+
+### In English and French
+CapDJ follows your Mac's language. To change it: CAP DJ icon in the menu bar › "Langue / Language".
+
+### For every style, every controller
+- **Energy adjusts to your library.** 10 is the liveliest music you own, whether you play techno, rap or zouk.
+- **Estimated BPM from 60 to 200**, from slow jams to hardcore. Between a tempo and its double, CapDJ looks at your library and the track's genre.
+- **Preview in your controller's headphones.** Choose the pair of outputs (usually 3-4) and check with the short test sound. When in doubt, CapDJ stays silent instead of sending sound to the room.
+- **Four decks**, for those who mix on four.
+
+### Also new
+- **Energy, from 1 to 10.** CapDJ listens to your files in the background, while no DJ software is open, and rates them. "Up" and "Down" rely on it. Streaming tracks (Apple Music, Spotify…) can't be measured.
+- **Plan a set.** An opening track, a length, a vibe: CapDJ suggests an ordered list. Move, replace or remove tracks, then follow it in the "Tonight" tab or export it.
+- **Your opinion counts.** "Good transition", "Don't suggest after this track", "Never suggest again", "Save for tonight".
+- **Preview a suggestion** without loading it onto a deck.
+- **Intro and outro loops** on tracks that have a Serato beatgrid. Your own loops stay put.
+- **Clean-up**: finds moved files and spots duplicate tracks. CapDJ shows, it never deletes or moves anything.
+- **"Check for updates"**: the only time CapDJ goes online, and only when you click.
+
+### With which software?
+- **Serato DJ**: everything works (current track, loading onto decks, cues and loops).
+- **Traktor, VirtualDJ, Engine DJ, rekordbox (XML export)**: library, suggestions and sets. You pick the current track yourself, and drag the suggestion into your software.
+
+### Install or update
+Quit CapDJ if it's open, download **CapDJ.dmg** below and drag CapDJ to Applications, replacing the old one. Your settings and cues are kept. The steps: https://djcapniice.github.io/capdj/en/

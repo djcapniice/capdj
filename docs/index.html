@@ -13,6 +13,9 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="fr" href="https://djcapniice.github.io/capdj/">
+<link rel="alternate" hreflang="en" href="https://djcapniice.github.io/capdj/en/">
+<link rel="alternate" hreflang="x-default" href="https://djcapniice.github.io/capdj/en/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -47,6 +50,8 @@
   .cta { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 600; border-radius: 980px; background: var(--rose);
          box-shadow: 0 10px 36px rgba(255,55,95,.38); transition: transform .25s ease, box-shadow .25s ease, background .25s; }
   .cta:hover { text-decoration: none; background: #ff4d71; transform: translateY(-2px); box-shadow: 0 16px 48px rgba(255,55,95,.55); }
+  nav .langue { color: var(--gris); font-size: 12px; font-weight: 600; letter-spacing: .02em; padding: 6px 0; }
+  nav .langue:hover { color: var(--blanc); text-decoration: none; }
   nav .cta { font-size: 12px; padding: 6px 14px; box-shadow: none; }
 
   /* ---------- Ouverture ---------- */
@@ -245,6 +250,7 @@
   /* Téléphone */
   @media (max-width: 734px) {
     nav .liens { display: none; }
+    .clavier .sep { display: none; }
     .hero { padding: 104px 16px 40px; min-height: auto; }
     h1 { font-size: 60px; } .slogan { font-size: 28px; } .chapo { font-size: 18px; }
     .actions .cta, .actions .lien { font-size: 17px; }
@@ -287,6 +293,7 @@
       <a href="#points-cue">Points Cue</a>
       <a href="#installation">Installation</a>
     </div>
+    <a class="langue" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
     <a class="cta" href="https://github.com/djcapniice/capdj/releases/latest/download/CapDJ.dmg">Télécharger</a>
   </div>
 </nav>
@@ -460,7 +467,7 @@
     <div class="etape apparait d2"><div class="n">3</div><h3>Autorisez</h3><p>Réglages Système › Confidentialité et sécurité : « Ouvrir quand même » à côté de CapDJ. Avant macOS 15 : clic droit sur l'app, puis « Ouvrir ». Une seule fois.</p></div>
     <div class="etape apparait d3"><div class="n">4</div><h3>Jouez</h3><p>CapDJ analyse votre Mac et montre ce qu'il a trouvé. Avec Serato, cliquez sur « Autoriser » pour charger sur les platines.</p></div>
   </div>
-  <p class="remarque apparait">CAP DJ n'est pas encore signé par Apple, d'où l'étape 3. Il faut macOS 12 ou plus récent. Charger sur les platines, suivre le morceau en cours et voir les points Cue demandent Serato DJ.</p>
+  <p class="remarque apparait">CAP DJ n'est pas encore signé par Apple, d'où l'étape 3. Il faut macOS 12 ou plus récent. Charger sur les platines, suivre le morceau en cours et voir les points Cue demandent Serato DJ. CAP DJ parle français et anglais, selon la langue de votre Mac.</p>
 </section>
 
 <section class="fin">

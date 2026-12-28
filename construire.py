@@ -1,6 +1,7 @@
-"""Fabrique docs/index.html (à partir de modele.html), favicon.svg et apple-touch-icon.png
+"""Fabrique docs/index.html et docs/en/index.html (à partir de modele.html et traduction.py), favicon.svg et apple-touch-icon.png
 avec le symbole CAP DJ tiré des fichiers de l'app (app/Outils/symbole*.txt)."""
 import os, re, subprocess
+from traduction import ANGLAIS
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 OUTILS = os.path.join(ICI, "..", "app", "Outils")
@@ -49,6 +50,17 @@ for cle, val in {"{{VUE_FIN}}": vue_fin, "{{VUE_EPAIS}}": vue_epais, "{{SYMBOLE_
     page = page.replace(cle, val)
 assert "{{" not in page
 open(os.path.join(ICI, "docs", "index.html"), "w", encoding="utf-8").write(page)
+
+# La même page en anglais.
+anglais = page
+for fr, en in ANGLAIS:
+    # Une espace insécable du modèle vaut une espace simple dans la table.
+    motif = re.compile(re.escape(fr).replace(r"\ ", "[ \u00a0\u202f]"))
+    trouves = len(motif.findall(anglais))
+    assert trouves == 1, f"{trouves} fois au lieu d'une dans modele.html : {fr[:80]}"
+    anglais = motif.sub(lambda _: en, anglais)
+os.makedirs(os.path.join(ICI, "docs", "en"), exist_ok=True)
+open(os.path.join(ICI, "docs", "en", "index.html"), "w", encoding="utf-8").write(anglais)
 
 # Icône d'onglet : carré noir arrondi, symbole épais blanc et point rose.
 vx, vy, vw, vh = [float(v) for v in vue_epais.split()]
