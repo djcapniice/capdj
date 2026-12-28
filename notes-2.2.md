@@ -1,10 +1,16 @@
-**CapDJ 2.1** fonctionne sur tous les Mac, avec votre logiciel DJ. Gratuit, version bêta.
+**CapDJ 2.2** fonctionne sur les Mac à partir de macOS 12, avec votre logiciel DJ et votre style de musique. Gratuit, version bêta.
 
-### Nouveautés de la 2.1
+### Pour tous les styles, tous les contrôleurs
+- **L'énergie se règle sur votre bibliothèque.** 10, c'est ce que vous avez de plus vif, que vous jouiez de la techno, du rap ou du zouk.
+- **BPM estimés de 60 à 200**, du slow au hardcore. Entre un tempo et son double, CapDJ regarde votre bibliothèque et le genre du morceau.
+- **Écoute au casque du contrôleur.** Choisissez la paire de sorties (3-4 le plus souvent) et vérifiez avec le petit son d'essai. Dans le doute, CapDJ se tait au lieu d'envoyer le son dans la salle.
+- **Quatre platines**, pour ceux qui mixent sur quatre.
+
+### Les autres nouveautés
 - **L'énergie, de 1 à 10.** CapDJ écoute vos fichiers en arrière-plan, quand aucun logiciel DJ n'est ouvert, et leur donne une note. « Monter » et « Descendre » s'appuient dessus. Les titres en ligne (Apple Music, Spotify…) ne peuvent pas être mesurés.
 - **Préparer une soirée.** Un morceau de départ, une durée, une ambiance : CapDJ propose une liste dans l'ordre. Déplacez, remplacez, retirez, puis suivez-la dans l'onglet « Ce soir » ou exportez-la.
 - **Votre avis compte.** « Bon enchaînement », « Ne plus proposer après ce morceau », « Ne plus jamais proposer », « Garder pour ce soir ».
-- **Écouter une suggestion** sans la charger sur une platine, sur la sortie de votre choix.
+- **Écouter une suggestion** sans la charger sur une platine, dans le copilote comme dans la préparation de soirée.
 - **Boucles d'intro et d'outro** proposées sur les morceaux qui ont une grille Serato. Vos propres boucles ne bougent pas.
 - **Ménage** : retrouve les fichiers déplacés et repère les titres en double. CapDJ montre, il ne supprime et ne déplace rien.
 - **« Vérifier les mises à jour »** : la seule fois où CapDJ va sur Internet, et seulement quand vous cliquez.
@@ -28,4 +34,4 @@ Quittez CapDJ (icône CAP DJ de la barre des menus › « Quitter CapDJ »), té
 ### Première installation
 Les étapes : https://djcapniice.github.io/capdj/
 
-Empreinte SHA-256 de CapDJ.dmg : `2e0dfac827f9f90af4e260dbfbe83b1d3ca19ef82f0fb1b36b8eebff3be11d1b`
+Empreinte SHA-256 de CapDJ.dmg : `1bf0f264c86dce3ff388739ec9b69dc7303225d5f201877015b2e2f31c9cf773`
