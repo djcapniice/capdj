@@ -29,7 +29,7 @@
   a:hover { text-decoration: underline; }
   .rose { color: var(--rose); }
 
-  /* Logo : symbole + « CAP » demi-gras + « DJ » régulier */
+  /* Logo : symbole + « CAP » demi-gras + « DJ » régulier */
   .logo { display: inline-flex; align-items: center; gap: .32em; color: var(--blanc); white-space: nowrap; }
   .logo svg { height: 1.2em; width: auto; flex: none; overflow: visible; }
   .logo .mot { letter-spacing: -0.02em; line-height: 1; }
@@ -216,7 +216,20 @@
   .js h1 .point { transform-box: fill-box; transform-origin: center; transform: scale(0); animation: pop .5s 1.85s cubic-bezier(.3,1.8,.5,1) forwards; }
   @keyframes pop { to { transform: scale(1); } }
 
+  /* Courbe de la soirée */
+  .courbe svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .courbe path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .courbe .voulu { stroke: #6e6e73; stroke-width: 3; stroke-dasharray: 2 12; }
+  .courbe .joue { stroke: #f5f5f7; stroke-width: 5; }
+  .courbe .sommet { fill: #ff375f; transform-box: fill-box; transform-origin: center; }
+  .js .courbe .joue { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  .js .courbe .sommet { transform: scale(0); }
+  .js .courbe.visible .joue { animation: dessine 2.2s .3s cubic-bezier(.4,0,.2,1) forwards; }
+  .js .courbe.visible .sommet { animation: pop .5s 1.6s cubic-bezier(.3,1.8,.5,1) forwards; }
+  .courbe .heures { display: flex; justify-content: space-between; margin-top: 18px; font-size: 13px; color: #a1a1a6; }
+
   @media (prefers-reduced-motion: reduce) {
+    .js .courbe .joue { stroke-dashoffset: 0; } .js .courbe .sommet { transform: none; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .js .apparait { opacity: 1; transform: none; }
     .js h1 .trace-masque { stroke-dashoffset: 0; } .js h1 .point { transform: none; }
@@ -270,6 +283,7 @@
     <a class="logo" href="#" aria-label="CAP DJ"><svg viewBox="20.0 20.0 203.3 160.0"><use href="#symbole-epais"/></svg><span class="mot"><b>CAP</b> <span>DJ</span></span></a>
     <div class="liens">
       <a href="#copilote">Copilote</a>
+      <a href="#soiree">Soirée</a>
       <a href="#points-cue">Points Cue</a>
       <a href="#installation">Installation</a>
     </div>
@@ -340,6 +354,37 @@
   </div>
 </section>
 
+<section id="soiree">
+  <div class="centre">
+    <p class="etiquette apparait">Soirée</p>
+    <h2 class="apparait">Votre soirée,<br><span class="rose">déjà dans l'ordre.</span></h2>
+    <p class="chapo apparait d1">Un morceau de départ, une durée, une ambiance. CAP DJ compose la liste, morceau par morceau. Vous changez ce que vous voulez.</p>
+  </div>
+  <div class="demo courbe apparait d1">
+    <svg viewBox="0 0 1000 300" role="img" aria-label="L'énergie de la soirée monte jusqu'à un pic vers 1 h 15, puis redescend">
+      <path class="voulu" d="M20 215 C200 205 330 150 470 70 C540 40 620 40 680 62 C790 105 880 190 980 235"/>
+      <path class="joue" pathLength="1" d="M20 215 L84 222 L148 200 L212 206 L276 172 L340 158 L404 118 L468 82 L532 60 L596 44 L660 66 L724 74 L788 122 L852 158 L916 206 L980 232"/>
+      <circle class="sommet" cx="596" cy="44" r="11"/>
+    </svg>
+    <div class="heures"><span>0 h</span><span>30 min</span><span>1 h</span><span>1 h 30</span><span>2 h</span></div>
+    <p class="legende">En pointillé, l'ambiance demandée. En blanc, l'énergie de vos morceaux.</p>
+  </div>
+  <div class="tuiles">
+    <div class="tuile apparait">
+      <p class="t">L'énergie, de 1 à 10.</p>
+      <p>CAP DJ écoute vos morceaux : rythme, aigus, puissance, basses. « Monter » et « Descendre » s'appuient dessus.</p>
+    </div>
+    <div class="tuile apparait d1">
+      <p class="t">Vous avez le dernier mot.</p>
+      <p>« Bon enchaînement », « Ne plus proposer », « Garder pour ce soir » : il retient ce que vous lui dites.</p>
+    </div>
+    <div class="tuile apparait d2">
+      <p class="t">Écoutez avant de charger.</p>
+      <p>Une suggestion se lit sans passer par une platine, sur la sortie de votre choix : votre casque, par exemple.</p>
+    </div>
+  </div>
+</section>
+
 <section id="points-cue" style="background: linear-gradient(180deg, #000, #070708 30%, #000);">
   <div class="centre">
     <p class="etiquette apparait">Points Cue</p>
@@ -379,7 +424,15 @@
     <div class="tuile apparait d2">
       <span class="retour" aria-hidden="true">↺</span>
       <p class="t">Rien n'est définitif.</p>
-      <p>Vos Cue sont sauvegardés avant chaque écriture. « Remettre comme avant » les rend, sans toucher au titre, à la pochette ni à la grille.</p>
+      <p>Vos Cue sont sauvegardés avant chaque écriture. « Remettre comme avant » les rend, sans toucher au titre, à la pochette ni à la grille.</p>
+    </div>
+    <div class="tuile moitie apparait">
+      <p class="t">Des boucles pour vos transitions.</p>
+      <p>Une dans l'intro, une dans l'outro, là où elles tournent bien. Vous les écoutez avant de les garder. Les vôtres ne bougent pas.</p>
+    </div>
+    <div class="tuile moitie apparait d1">
+      <p class="t">Le ménage, sans risque.</p>
+      <p>Il retrouve les fichiers déplacés et repère les titres en double. Il montre, vous décidez : rien n'est supprimé.</p>
     </div>
     <div class="tuile moitie apparait">
       <p class="t">Un dossier entier, en une fois.</p>
@@ -399,13 +452,13 @@
   <div class="centre">
     <p class="etiquette apparait">Installation</p>
     <h2 class="apparait">Prêt en <span class="rose">deux minutes.</span></h2>
-    <p class="chapo apparait d1">Gratuit, sans compte et sans abonnement. CAP DJ ne s'installe que sur votre Mac et n'envoie rien sur Internet.</p>
+    <p class="chapo apparait d1">Gratuit, sans compte et sans abonnement. Votre musique et vos soirées restent sur votre Mac. CAP DJ ne va sur Internet que si vous cliquez sur « Vérifier les mises à jour ».</p>
   </div>
   <div class="etapes">
     <div class="etape apparait"><div class="n">1</div><h3>Téléchargez</h3><p>Ouvrez <b>CapDJ.dmg</b> et glissez CapDJ dans le dossier Applications.</p></div>
-    <div class="etape apparait d1"><div class="n">2</div><h3>Ouvrez</h3><p>Lancez CapDJ. Si macOS dit qu'il ne peut pas vérifier l'app, cliquez sur « Terminé ».</p></div>
-    <div class="etape apparait d2"><div class="n">3</div><h3>Autorisez</h3><p>Réglages Système › Confidentialité et sécurité : « Ouvrir quand même » à côté de CapDJ. Avant macOS 15 : clic droit sur l'app, puis « Ouvrir ». Une seule fois.</p></div>
-    <div class="etape apparait d3"><div class="n">4</div><h3>Jouez</h3><p>CapDJ analyse votre Mac et montre ce qu'il a trouvé. Avec Serato, cliquez sur « Autoriser » pour charger sur les platines.</p></div>
+    <div class="etape apparait d1"><div class="n">2</div><h3>Ouvrez</h3><p>Lancez CapDJ. Si macOS dit qu'il ne peut pas vérifier l'app, cliquez sur « Terminé ».</p></div>
+    <div class="etape apparait d2"><div class="n">3</div><h3>Autorisez</h3><p>Réglages Système › Confidentialité et sécurité : « Ouvrir quand même » à côté de CapDJ. Avant macOS 15 : clic droit sur l'app, puis « Ouvrir ». Une seule fois.</p></div>
+    <div class="etape apparait d3"><div class="n">4</div><h3>Jouez</h3><p>CapDJ analyse votre Mac et montre ce qu'il a trouvé. Avec Serato, cliquez sur « Autoriser » pour charger sur les platines.</p></div>
   </div>
   <p class="remarque apparait">CAP DJ n'est pas encore signé par Apple, d'où l'étape 3. Il faut macOS 12 ou plus récent. Charger sur les platines, suivre le morceau en cours et voir les points Cue demandent Serato DJ.</p>
 </section>
