@@ -63,4 +63,4 @@ Menu (three lines) › “Libraries…” › “Copy report”. It contains no 
 The Mac version is [here](https://github.com/djcapniice/capdj/releases/latest).
 
 ---
-SHA-256 : `EMPREINTE`
+SHA-256 : `b8ee0bb42d8aa47a24519aaf0a7bc4475e183c304a7ef4e7cdbac1664a8b0670`
