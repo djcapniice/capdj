@@ -17,7 +17,7 @@ CapDJ est une app pour Mac, et en version d'essai pour Windows, qui fonctionne �
 
 Il faut un Mac sous macOS 12 ou plus récent (Apple Silicon ou Intel).
 
-👉 **[Essayer CapDJ sur Windows](https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip)** — première version d'essai, pour Windows 10 et 11 (64 bits). Elle contient le copilote et vos bibliothèques ; les points Cue, la préécoute, l'énergie et la préparation de soirée sont pour l'instant sur Mac seulement. Le mode d'emploi est dans le dossier.
+👉 **[Essayer CapDJ sur Windows](https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip)** — version d'essai, pour Windows 10 et 11 (64 bits). Elle contient le copilote, vos bibliothèques et les points Cue ; la préécoute, l'énergie et la préparation de soirée sont pour l'instant sur Mac seulement. Le mode d'emploi est dans le dossier.
 
 ## Installation sur Mac
 

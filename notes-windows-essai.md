@@ -1,14 +1,18 @@
 *English notes below.*
 
-**Deuxième version d'essai de CapDJ pour Windows (2.3).** Pour Windows 10 et 11 (64 bits). Gratuite, en français et en anglais.
+**Troisième version d'essai de CapDJ pour Windows (2.3).** Pour Windows 10 et 11 (64 bits). Gratuite, en français et en anglais.
 
-⚠️ **Essayez-la chez vous, pas en soirée.** Le chargement sur les platines n'a pas encore été confirmé dans Serato sous Windows.
+⚠️ **Essayez-la chez vous, pas en soirée.** Le chargement sur les platines et les points Cue n'ont pas encore été confirmés dans Serato sous Windows.
 
-### Nouveau dans l'essai 2
-- **Le même dessin fin que sur Mac**, avec des menus plus légers.
-- **La bande grise au-dessus de la fenêtre a disparu.**
+### Nouveau dans l'essai 3 : les points Cue
+- **Des Cue proposés selon la structure du morceau**, et une boucle sur l'intro et sur l'outro quand elle tourne bien.
+- **Calez à l'oreille** : écoutez, décalez d'une mesure ou d'un temps, puis validez. L'écoute peut aller dans le casque d'un contrôleur.
+- **Écrits dans vos morceaux** (MP3, M4A, WAV, AIFF, FLAC), au format de Serato. Si Serato est ouvert, CapDJ attend que vous le fermiez.
+- **« Remettre comme avant »** rend au morceau ses Cue d'origine.
 
-Vous aviez l'essai 1 ? Quittez CapDJ (clic droit sur son icône près de l'horloge › « Quitter CapDJ »), puis remplacez le dossier. Vos réglages sont conservés.
+Commencez par **un seul morceau**, de préférence une copie, et vérifiez-le dans Serato avant d'en valider plusieurs.
+
+Vous aviez un essai précédent ? Quittez CapDJ (clic droit sur son icône près de l'horloge › « Quitter CapDJ »), puis remplacez le dossier. Vos réglages sont conservés.
 
 ### Installer
 1. Téléchargez **CapDJ-Windows.zip** ci-dessous, clic droit › « Extraire tout », et rangez le dossier CapDJ dans Documents.
@@ -21,7 +25,7 @@ Vous aviez l'essai 1 ? Quittez CapDJ (clic droit sur son icône près de l'horlo
 - Avec Serato : suit le morceau en cours et charge sur la platine 1 ou 2.
 
 ### Pas encore sur Windows
-Points Cue et boucles, préécoute, énergie, préparation de soirée, ménage.
+Préécoute dans le copilote, énergie, préparation de soirée, ménage.
 
 ### En cas de problème
 Menu (les trois traits) › « Bibliothèques… » › « Copier le rapport ». Il ne contient ni titres ni noms.
@@ -30,15 +34,19 @@ La version pour Mac est [ici](https://github.com/djcapniice/capdj/releases/lates
 
 ---
 
-**Second trial version of CapDJ for Windows (2.3).** For Windows 10 and 11 (64-bit). Free, in English and French.
+**Third trial version of CapDJ for Windows (2.3).** For Windows 10 and 11 (64-bit). Free, in English and French.
 
-⚠️ **Try it at home, not at a gig.** Loading onto the decks hasn't been confirmed in Serato on Windows yet.
+⚠️ **Try it at home, not at a gig.** Deck loading and cue points haven't been confirmed in Serato on Windows yet.
 
-### New in trial 2
-- **The same fine look as on Mac**, with lighter menus.
-- **The grey strip above the window is gone.**
+### New in trial 3: cue points
+- **Cues suggested from the track's structure**, plus a loop on the intro and the outro when it loops well.
+- **Set them by ear**: listen, move by one bar or one beat, then approve. You can listen on a controller's headphones.
+- **Written into your tracks** (MP3, M4A, WAV, AIFF, FLAC), in Serato's format. If Serato is open, CapDJ waits until you close it.
+- **“Restore original cues”** gives the track back the cues it had before.
 
-Already have trial 1? Quit CapDJ (right-click its icon near the clock › “Quit CapDJ”), then replace the folder. Your settings are kept.
+Start with **one track**, ideally a copy, and check it in Serato before approving several.
+
+Already have an earlier trial? Quit CapDJ (right-click its icon near the clock › “Quit CapDJ”), then replace the folder. Your settings are kept.
 
 ### Install
 1. Download **CapDJ-Windows.zip** below, right-click › “Extract All”, and keep the CapDJ folder in Documents.
@@ -51,7 +59,7 @@ Already have trial 1? Quit CapDJ (right-click its icon near the clock › “Qui
 - With Serato: follows the current track and loads onto deck 1 or 2.
 
 ### Not on Windows yet
-Cue points and loops, pre-listening, energy, set planning, clean-up.
+Pre-listening in the co-pilot, energy, set planning, clean-up.
 
 ### If something goes wrong
 Menu (three lines) › “Libraries…” › “Copy report”. It contains no track titles and no names.
@@ -59,4 +67,4 @@ Menu (three lines) › “Libraries…” › “Copy report”. It contains no 
 The Mac version is [here](https://github.com/djcapniice/capdj/releases/latest).
 
 ---
-SHA-256 : `bf7b0d4231cd3817a67b2f06ea066455de54bbdfd02833a4bdb67fe338ae27d9`
+SHA-256 : `EMPREINTE`
