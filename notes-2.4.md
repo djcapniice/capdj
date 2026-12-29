@@ -42,4 +42,4 @@ Keep a copy of your music on another disk, and start with a single track.
 Quit CapDJ if it's open, download **CapDJ.dmg** below and drag CapDJ to Applications, replacing the old one. Your settings and cues are kept. macOS asks for “Open Anyway” again, as on first install. The steps: https://djcapniice.github.io/capdj/en/
 
 ---
-SHA-256 : `d3baba7f8434560575e5d3f351b89623d9df25ae7dc082ae7824ecc6c1348e35`
+SHA-256 : `d4b7eaa6fc71ee8d2854010841bd5aec00e0513db41f60b4ae12df61e786055a`
