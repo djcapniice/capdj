@@ -63,4 +63,4 @@ Menu (three lines) › “Libraries…” › “Copy report” › “Get help�
 The Mac version is [here](https://github.com/djcapniice/capdj/releases/latest).
 
 ---
-SHA-256 : `À REMPLIR`
+SHA-256 : `db3512f1842e99088a5f5a5b44eec29ff88c6bb75a018b5e1340fdc1ddbb9e1d`
