@@ -1,18 +1,19 @@
 *English notes below.*
 
-**Troisième version d'essai de CapDJ pour Windows (2.3).** Pour Windows 10 et 11 (64 bits). Gratuite, en français et en anglais.
+**Quatrième version d'essai de CapDJ pour Windows (2.3).** Pour Windows 10 et 11 (64 bits). Gratuite, en français et en anglais.
 
 ⚠️ **Essayez-la chez vous, pas en soirée.** Le chargement sur les platines et les points Cue n'ont pas encore été confirmés dans Serato sous Windows.
 
-### Nouveau dans l'essai 3 : les points Cue
-- **Des Cue proposés selon la structure du morceau**, et une boucle sur l'intro et sur l'outro quand elle tourne bien.
-- **Calez à l'oreille** : écoutez, décalez d'une mesure ou d'un temps, puis validez. L'écoute peut aller dans le casque d'un contrôleur.
-- **Écrits dans vos morceaux** (MP3, M4A, WAV, AIFF, FLAC), au format de Serato. Si Serato est ouvert, CapDJ attend que vous le fermiez.
-- **« Remettre comme avant »** rend au morceau ses Cue d'origine.
+### Nouveau dans l'essai 4 : les mêmes fonctions que sur Mac
+- **Écouter avant de charger** : ▶ sur chaque suggestion. Clic droit sur ▶ › « Écouter sur… » pour choisir le casque de votre contrôleur.
+- **L'énergie de chaque morceau**, de 1 à 10. CapDJ écoute votre musique en arrière-plan, et se met en pause tant que votre logiciel DJ est ouvert.
+- **Préparer une soirée** : choisissez le premier morceau, la durée et l'ambiance, CapDJ propose un ordre que vous changez à la souris.
+- **Ménage** : retrouve les fichiers déplacés et compare les titres en double. Il ne supprime rien.
+- **Vérifier les mises à jour**, dans le menu, seulement quand vous le demandez.
 
-Commencez par **un seul morceau**, de préférence une copie, et vérifiez-le dans Serato avant d'en valider plusieurs.
+Pour les points Cue, commencez par **un seul morceau**, de préférence une copie, et vérifiez-le dans Serato avant d'en valider plusieurs.
 
-Vous aviez un essai précédent ? Quittez CapDJ (clic droit sur son icône près de l'horloge › « Quitter CapDJ »), puis remplacez le dossier. Vos réglages sont conservés.
+Vous aviez un essai précédent ? Quittez CapDJ (clic droit sur son icône près de l'horloge › « Quitter CapDJ »), puis remplacez le dossier. Vos réglages et vos Cue sont conservés.
 
 ### Installer
 1. Téléchargez **CapDJ-Windows.zip** ci-dessous, clic droit › « Extraire tout », et rangez le dossier CapDJ dans Documents.
@@ -24,9 +25,6 @@ Vous aviez un essai précédent ? Quittez CapDJ (clic droit sur son icône près
 - Propose le prochain morceau selon la tonalité, le tempo et vos soirées.
 - Avec Serato : suit le morceau en cours et charge sur la platine 1 ou 2.
 
-### Pas encore sur Windows
-Préécoute dans le copilote, énergie, préparation de soirée, ménage.
-
 ### En cas de problème
 Menu (les trois traits) › « Bibliothèques… » › « Copier le rapport ». Il ne contient ni titres ni noms.
 
@@ -34,19 +32,20 @@ La version pour Mac est [ici](https://github.com/djcapniice/capdj/releases/lates
 
 ---
 
-**Third trial version of CapDJ for Windows (2.3).** For Windows 10 and 11 (64-bit). Free, in English and French.
+**Fourth trial version of CapDJ for Windows (2.3).** For Windows 10 and 11 (64-bit). Free, in English and French.
 
 ⚠️ **Try it at home, not at a gig.** Deck loading and cue points haven't been confirmed in Serato on Windows yet.
 
-### New in trial 3: cue points
-- **Cues suggested from the track's structure**, plus a loop on the intro and the outro when it loops well.
-- **Set them by ear**: listen, move by one bar or one beat, then approve. You can listen on a controller's headphones.
-- **Written into your tracks** (MP3, M4A, WAV, AIFF, FLAC), in Serato's format. If Serato is open, CapDJ waits until you close it.
-- **“Restore original cues”** gives the track back the cues it had before.
+### New in trial 4: the same features as on Mac
+- **Listen before loading**: ▶ on every suggestion. Right-click ▶ › “Listen on…” to choose your controller's headphones.
+- **The energy of each track**, from 1 to 10. CapDJ listens to your music in the background, and pauses while your DJ software is open.
+- **Plan a set**: choose the first track, the length and the vibe, and CapDJ suggests an order you can change with the mouse.
+- **Clean-up**: finds moved files and compares duplicate titles. It deletes nothing.
+- **Check for updates**, in the menu, only when you ask.
 
-Start with **one track**, ideally a copy, and check it in Serato before approving several.
+For cue points, start with **one track**, ideally a copy, and check it in Serato before approving several.
 
-Already have an earlier trial? Quit CapDJ (right-click its icon near the clock › “Quit CapDJ”), then replace the folder. Your settings are kept.
+Already have an earlier trial? Quit CapDJ (right-click its icon near the clock › “Quit CapDJ”), then replace the folder. Your settings and cues are kept.
 
 ### Install
 1. Download **CapDJ-Windows.zip** below, right-click › “Extract All”, and keep the CapDJ folder in Documents.
@@ -58,13 +57,10 @@ Already have an earlier trial? Quit CapDJ (right-click its icon near the clock �
 - Suggests your next track from key, tempo and your past sets.
 - With Serato: follows the current track and loads onto deck 1 or 2.
 
-### Not on Windows yet
-Pre-listening in the co-pilot, energy, set planning, clean-up.
-
 ### If something goes wrong
 Menu (three lines) › “Libraries…” › “Copy report”. It contains no track titles and no names.
 
 The Mac version is [here](https://github.com/djcapniice/capdj/releases/latest).
 
 ---
-SHA-256 : `ee455ea17a92589a630f8de301be6bd96c349ce73ba50e9d094ca6c36778b39d`
+SHA-256 : `EMPREINTE`
