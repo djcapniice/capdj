@@ -121,33 +121,39 @@
   .avantages li b { display: block; color: var(--blanc); font-size: 17px; }
   .avantages .ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; background: var(--tuile2); border: 1px solid var(--filet); }
   .avantages .ico svg { width: 18px; height: 18px; }
-  .scene { perspective: 1400px; }
-  .panneau { position: relative; border-radius: 26px; padding: 16px; background: rgba(28,28,30,.82); border: 1px solid rgba(255,255,255,.12);
-             backdrop-filter: blur(30px); box-shadow: 0 50px 120px rgba(0,0,0,.7); transform-origin: 50% 100%; will-change: transform; }
-  .panneau::before { content: ""; position: absolute; inset: -40px; z-index: -1; border-radius: 60px; filter: blur(70px); opacity: .35;
-                     background: radial-gradient(circle at 35% 35%, var(--rose), transparent 60%); }
-  .onglets { display: flex; gap: 4px; padding: 3px; border-radius: 980px; background: rgba(255,255,255,.06); margin-bottom: 12px; font-size: 13px; }
-  .onglets span { flex: 1; text-align: center; padding: 6px; border-radius: 980px; color: var(--gris); }
-  .onglets .actif { background: rgba(255,255,255,.14); color: var(--blanc); font-weight: 600; }
-  .en-cours { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid var(--filet); margin-bottom: 10px; }
-  .en-cours .infos { flex: 1; min-width: 0; transition: opacity .35s, transform .35s; }
+  .scene { position: relative; min-width: 0; perspective: 1400px; }
+  .panneau { position: relative; border-radius: 22px; padding: 20px 22px 14px; background: #0f1112; border: 1px solid rgba(255,255,255,.1);
+             box-shadow: 0 50px 120px rgba(0,0,0,.7); transform-origin: 50% 100%; will-change: transform; }
+  /* La lueur reste derrière la fenêtre, qui garde son noir. */
+  .scene::before { content: ""; position: absolute; inset: -30px; border-radius: 60px; filter: blur(70px); opacity: .3;
+                   background: radial-gradient(circle at 35% 35%, var(--rose), transparent 60%); }
+  .onglets { display: flex; gap: 22px; margin-bottom: 20px; font-size: 14px; }
+  .onglets span { position: relative; padding-bottom: 10px; color: var(--gris); }
+  .onglets .actif { color: var(--blanc); font-weight: 600; }
+  .onglets .actif::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: var(--rose); }
+  .en-cours .infos { transition: opacity .35s, transform .35s; }
   .en-cours .infos.change { opacity: 0; transform: translateX(-10px); }
-  .titre-m { font-weight: 600; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .artiste-m { color: var(--gris); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .cle-m { flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 14px; color: #111; transition: background .5s; }
-  .bpm-m { text-align: right; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
-  .bpm-m small { display: block; font-size: 10px; font-weight: 600; color: var(--gris); }
-  .liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; min-height: 248px; }
-  .ligne { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 14px; background: rgba(255,255,255,.045);
-           animation: entre .55s cubic-bezier(.2,.8,.2,1) both; transition: background .3s, transform .3s; }
-  .ligne .cle-m { width: 34px; height: 34px; font-size: 11px; border-radius: 9px; }
+  .en-cours .titre-m { font-size: 27px; font-weight: 300; line-height: 1.2; letter-spacing: -0.02em; }
+  .en-cours .artiste-m { font-size: 14px; margin-top: 2px; }
+  .mesures { display: grid; grid-template-columns: repeat(3, 1fr); margin: 18px 0 4px; padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .mesures div + div { border-left: 1px solid rgba(255,255,255,.12); padding-left: 18px; }
+  .mesures b { font-size: 30px; font-weight: 300; line-height: 1.1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; transition: color .5s; }
+  .mesures i { font-style: normal; font-size: 13px; color: var(--gris); margin-left: 5px; letter-spacing: 0; }
+  .mesures small { display: block; font-size: 12px; color: var(--gris); letter-spacing: 0; margin-top: 3px; }
+  .titre-m { font-weight: 500; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .artiste-m { color: var(--gris); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: 0; }
+  .cle-m { flex: none; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-weight: 600; font-size: 12px; letter-spacing: 0;
+           color: var(--ton); border: 1px solid var(--ton); }
+  .liste { list-style: none; margin: 0; padding: 0; min-height: 252px; }
+  .ligne { display: flex; align-items: center; gap: 13px; height: 63px; border-bottom: 1px solid rgba(255,255,255,.09); animation: entre .55s cubic-bezier(.2,.8,.2,1) both; }
+  .ligne:last-child { border-bottom: 0; }
   .ligne .infos { flex: 1; min-width: 0; }
-  .ligne .titre-m { font-size: 14px; } .ligne .artiste-m { font-size: 12px; }
-  .ligne .bpm { color: var(--gris); font-weight: 600; font-variant-numeric: tabular-nums; font-size: 14px; }
-  .deck { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #fff;
-          background: rgba(255,55,95,.78); transition: transform .2s, box-shadow .2s, background .2s; }
-  .ligne.choisie { background: rgba(255,55,95,.14); transform: scale(1.02); }
-  .deck.presse { transform: scale(.85); background: #fff; color: var(--rose); box-shadow: 0 0 0 6px rgba(255,55,95,.3), 0 0 26px rgba(255,55,95,.85); }
+  .ligne .bpm { font-weight: 300; font-variant-numeric: tabular-nums; font-size: 18px; }
+  .deck { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 600; color: var(--blanc);
+          border: 1px solid rgba(255,55,95,.75); transition: transform .2s, box-shadow .2s, background .2s; }
+  .deck + .deck { margin-left: -6px; }
+  .ligne.choisie .titre-m { color: #fff; }
+  .deck.presse { transform: scale(.9); background: var(--rose); color: #fff; box-shadow: 0 0 0 5px rgba(255,55,95,.2), 0 0 22px rgba(255,55,95,.6); }
   @keyframes entre { from { opacity: 0; transform: translateY(14px); } }
   .toast { position: absolute; left: 50%; bottom: -18px; transform: translate(-50%, 10px); opacity: 0; white-space: nowrap; font-size: 13px; font-weight: 600;
            padding: 8px 14px; border-radius: 980px; background: rgba(28,28,30,.9); color: var(--blanc); border: 1px solid rgba(255,55,95,.45); backdrop-filter: blur(10px);
@@ -269,7 +275,10 @@
     .suivant .nom > span { white-space: nowrap; } .suivant .nom small { display: none; }
     section { padding: 90px 16px; }
     h2 { font-size: 40px; } .fin h2 { font-size: 42px; } .fin .grand-logo { font-size: 42px; }
-    .copilote { grid-template-columns: 1fr; gap: 50px; }
+    .copilote { grid-template-columns: minmax(0, 1fr); gap: 50px; }
+    .mesures { grid-template-columns: .8fr 1.15fr 1.05fr; }
+    .mesures div + div { padding-left: 14px; }
+    .mesures b { font-size: 27px; } .mesures i { font-size: 12px; margin-left: 4px; }
     .copilote .texte h2, .copilote .texte .chapo { text-align: center; }
     .demo { padding: 14px; border-radius: 22px; }
     .demo canvas { height: 150px; }
@@ -357,9 +366,14 @@
       <div class="panneau" id="panneau">
         <div class="onglets"><span class="actif">My tracks</span><span>Discover</span></div>
         <div class="en-cours">
-          <div class="cle-m" id="pc-cle">11A</div>
-          <div class="infos" id="pc-infos"><div class="titre-m" id="pc-titre">Noite de Luanda</div><div class="artiste-m" id="pc-artiste">Kiala &amp; Mano Zé</div></div>
-          <div class="bpm-m"><span id="pc-bpm">124</span><small>BPM</small></div>
+          <div class="infos" id="pc-infos">
+            <div class="titre-m" id="pc-titre">Noite de Luanda</div><div class="artiste-m" id="pc-artiste">Kiala &amp; Mano Zé</div>
+            <div class="mesures">
+              <div><b id="pc-bpm">124</b><small>BPM</small></div>
+              <div><b id="pc-cle">11A</b><i id="pc-ton">F♯m</i><small>Key</small></div>
+              <div><b id="pc-energie">7</b><i>out of 10</i><small>Energy</small></div>
+            </div>
+          </div>
         </div>
         <ul class="liste" id="pc-liste"></ul>
         <div class="toast" id="pc-toast"><i>●</i> Loaded on deck 1</div>
@@ -602,29 +616,30 @@
   // ---------- Copilote animé ----------
   (function () {
     var morceaux = [
-      ['Noite de Luanda', 'Kiala & Mano Zé', 124, 11, 'A'], ['Areia Branca', 'Dona Lu', 123, 11, 'A'], ['Kuduro do Bairro', 'DJ Mabanza', 125, 12, 'A'],
-      ['Sol de Abidjan', 'Awa Koné', 122, 10, 'A'], ['Tarraxo Lento', 'Neto Silva', 124, 11, 'B'], ['Maré Alta', 'Yuri K.', 126, 12, 'A'],
-      ['Coração Quente', 'Lina Mbaye', 123, 10, 'A'], ['Lumière d\'Accra', 'Ama Mensah', 124, 11, 'B'], ['Kizomba da Ilha', 'Edu Tavares', 122, 1, 'A'],
-      ['Batida Fina', 'Rui Mendes', 125, 12, 'B']
+      ['Noite de Luanda', 'Kiala & Mano Zé', 124, 11, 'A', 'F♯m', 7], ['Areia Branca', 'Dona Lu', 123, 11, 'A', 'F♯m', 7], ['Kuduro do Bairro', 'DJ Mabanza', 125, 12, 'A', 'D♭m', 9],
+      ['Sol de Abidjan', 'Awa Koné', 122, 12, 'A', 'D♭m', 8], ['Tarraxo Lento', 'Neto Silva', 124, 11, 'A', 'F♯m', 6], ['Maré Alta', 'Yuri K.', 126, 11, 'A', 'F♯m', 8],
+      ['Coração Quente', 'Lina Mbaye', 123, 11, 'B', 'A', 7], ['Lumière d\'Accra', 'Ama Mensah', 124, 11, 'B', 'A', 8], ['Kizomba da Ilha', 'Edu Tavares', 122, 12, 'B', 'E', 6],
+      ['Batida Fina', 'Rui Mendes', 125, 12, 'A', 'D♭m', 8]
     ];
-    function fond(m) { return 'hsl(' + (((m[3] - 1) * 30 + 165) % 360) + ',100%,70%)'; }
+    function ton(m) { return 'hsl(' + (((m[3] - 1) * 30 + 165) % 360) + ',100%,70%)'; }
     var liste = document.getElementById('pc-liste'), toast = document.getElementById('pc-toast');
     var cle = document.getElementById('pc-cle'), infos = document.getElementById('pc-infos');
     var titre = document.getElementById('pc-titre'), artiste = document.getElementById('pc-artiste'), bpmEl = document.getElementById('pc-bpm');
+    var tonEl = document.getElementById('pc-ton'), energie = document.getElementById('pc-energie');
     var courant = 0, actif = false, panneau = document.getElementById('panneau');
     function rendreListe() {
       liste.innerHTML = '';
       for (var i = 1; i <= 4; i++) {
         var m = morceaux[(courant + i) % morceaux.length];
         var li = document.createElement('li'); li.className = 'ligne'; li.style.animationDelay = (i * 0.08) + 's';
-        li.innerHTML = '<div class="cle-m" style="background:' + fond(m) + '">' + m[3] + m[4] + '</div><div class="infos"><div class="titre-m">' + m[0] +
-          '</div><div class="artiste-m">' + m[1] + (i % 2 ? ' · same key' : '') + '</div></div><span class="bpm">' + m[2] + '</span><span class="deck">1</span><span class="deck">2</span>';
+        li.innerHTML = '<div class="cle-m" style="--ton:' + ton(m) + '">' + m[3] + m[4] + '</div><div class="infos"><div class="titre-m">' + m[0] +
+          '</div><div class="artiste-m">' + m[1] + (m[5] === morceaux[courant][5] ? ' · same key' : '') + '</div></div><span class="bpm">' + m[2] + '</span><span class="deck">1</span><span class="deck">2</span>';
         liste.appendChild(li);
       }
     }
     function rendreCourant() {
       var m = morceaux[courant];
-      cle.textContent = m[3] + m[4]; cle.style.background = fond(m);
+      cle.textContent = m[3] + m[4]; cle.style.color = ton(m); tonEl.textContent = m[5]; energie.textContent = m[6];
       titre.textContent = m[0]; artiste.textContent = m[1]; bpmEl.textContent = m[2];
     }
     rendreCourant(); rendreListe();

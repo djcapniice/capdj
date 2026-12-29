@@ -1,8 +1,14 @@
 *English notes below.*
 
-**Première version d'essai de CapDJ pour Windows.** Pour Windows 10 et 11 (64 bits). Gratuite, en français et en anglais.
+**Deuxième version d'essai de CapDJ pour Windows (2.3).** Pour Windows 10 et 11 (64 bits). Gratuite, en français et en anglais.
 
 ⚠️ **Essayez-la chez vous, pas en soirée.** Le chargement sur les platines n'a pas encore été confirmé dans Serato sous Windows.
+
+### Nouveau dans l'essai 2
+- **Le même dessin fin que sur Mac**, avec des menus plus légers.
+- **La bande grise au-dessus de la fenêtre a disparu.**
+
+Vous aviez l'essai 1 ? Quittez CapDJ (clic droit sur son icône près de l'horloge › « Quitter CapDJ »), puis remplacez le dossier. Vos réglages sont conservés.
 
 ### Installer
 1. Téléchargez **CapDJ-Windows.zip** ci-dessous, clic droit › « Extraire tout », et rangez le dossier CapDJ dans Documents.
@@ -24,9 +30,15 @@ La version pour Mac est [ici](https://github.com/djcapniice/capdj/releases/lates
 
 ---
 
-**First trial version of CapDJ for Windows.** For Windows 10 and 11 (64-bit). Free, in English and French.
+**Second trial version of CapDJ for Windows (2.3).** For Windows 10 and 11 (64-bit). Free, in English and French.
 
 ⚠️ **Try it at home, not at a gig.** Loading onto the decks hasn't been confirmed in Serato on Windows yet.
+
+### New in trial 2
+- **The same fine look as on Mac**, with lighter menus.
+- **The grey strip above the window is gone.**
+
+Already have trial 1? Quit CapDJ (right-click its icon near the clock › “Quit CapDJ”), then replace the folder. Your settings are kept.
 
 ### Install
 1. Download **CapDJ-Windows.zip** below, right-click › “Extract All”, and keep the CapDJ folder in Documents.
@@ -47,4 +59,4 @@ Menu (three lines) › “Libraries…” › “Copy report”. It contains no 
 The Mac version is [here](https://github.com/djcapniice/capdj/releases/latest).
 
 ---
-SHA-256 : `4c6d92647982189ff3e4980bdc9581e3d4e7d287bad7fc472ceae4181b1983cb`
+SHA-256 : `bf7b0d4231cd3817a67b2f06ea066455de54bbdfd02833a4bdb67fe338ae27d9`

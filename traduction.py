@@ -59,6 +59,8 @@ ANGLAIS = [
      "<b>Discover</b>Streaming tracks in your Serato library that you've never played, suggested separately."),
     ('<span class="actif">Mes sons</span><span>À découvrir</span>', '<span class="actif">My tracks</span><span>Discover</span>'),
     ("Chargé sur la platine 1", "Loaded on deck 1"),
+    ("<small>Tonalité</small>", "<small>Key</small>"),
+    ("<i>sur 10</i><small>Énergie</small>", "<i>out of 10</i><small>Energy</small>"),
     ("' · même ton'", "' · same key'"),
     # Soirée
     ('<p class="etiquette apparait">Soirée</p>', '<p class="etiquette apparait">Sets</p>'),
