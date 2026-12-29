@@ -4,7 +4,7 @@
 
 **Par DJ Cap Niice · gratuit · version bêta · français et anglais** — [site](https://djcapniice.github.io/capdj/) · [English](https://djcapniice.github.io/capdj/en/)
 
-CapDJ est une app pour Mac, et en version d'essai pour Windows, qui fonctionne à côté de votre logiciel DJ : Serato, Traktor, VirtualDJ, Engine DJ ou l'export de rekordbox.
+CapDJ est une app pour Mac et Windows qui fonctionne à côté de votre logiciel DJ : Serato, Traktor, VirtualDJ, Engine DJ ou l'export de rekordbox.
 
 - **Le prochain morceau.** CapDJ propose la suite à partir de votre bibliothèque, de vos bacs et de vos habitudes de soirée.
 - **Sur la platine en un clic.** Avec Serato, les boutons 1 et 2 chargent le morceau directement sur la platine.
@@ -17,7 +17,7 @@ CapDJ est une app pour Mac, et en version d'essai pour Windows, qui fonctionne �
 
 Il faut un Mac sous macOS 12 ou plus récent (Apple Silicon ou Intel).
 
-👉 **[Essayer CapDJ sur Windows](https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip)** — version d'essai, pour Windows 10 et 11 (64 bits). Elle a les mêmes fonctions que la version Mac. Le mode d'emploi est dans le dossier.
+👉 **[Télécharger CapDJ pour Windows](https://github.com/djcapniice/capdj/releases/download/windows/CapDJ-Windows.zip)** — pour Windows 10 et 11 (64 bits). Elle a les mêmes fonctions que la version Mac. Commencez chez vous : le chargement sur les platines et les points Cue restent à confirmer dans Serato sous Windows. Le mode d'emploi est dans le dossier.
 
 ## Installation sur Mac
 
