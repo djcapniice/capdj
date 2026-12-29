@@ -210,6 +210,16 @@
   .systeme span { font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--rose); border: 1px solid rgba(255,55,95,.45); border-radius: 980px; padding: 4px 12px; margin-left: 8px; vertical-align: middle; }
   .remarque { max-width: 720px; margin: 34px auto 0; text-align: center; color: var(--faible); font-size: 14px; }
 
+  /* Aide : des lignes fines, un sujet par ligne */
+  .aide { max-width: 940px; margin: 64px auto 0; padding: 0; }
+  .aide > div { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding: 34px 0; border-top: 1px solid var(--filet); }
+  .aide > div:last-child { border-bottom: 1px solid var(--filet); }
+  .aide dt { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+  .aide dd { margin: 0; color: var(--gris); font-size: 17px; line-height: 1.5; }
+  .aide dd p { margin: 0 0 12px; } .aide dd p:last-child { margin: 0; }
+  .aide .cta { margin: 10px 0 14px; font-size: 16px; padding: 12px 24px; }
+  .aide small { display: block; font-size: 14px; color: var(--faible); }
+
   /* Fin */
   .fin { text-align: center; overflow: hidden; }
   .fin .halo { position: absolute; left: 50%; top: 50%; width: 900px; height: 520px; transform: translate(-50%, -50%); filter: blur(110px); opacity: .32; pointer-events: none;
@@ -287,6 +297,7 @@
     .tuile, .tuile.moitie { grid-column: span 1; padding: 28px 24px; }
     .tuile .compteur { font-size: 84px; }
     .etapes { grid-template-columns: 1fr; }
+    .aide > div { grid-template-columns: 1fr; gap: 10px; padding: 26px 0; }
   }
 </style>
 <script>document.documentElement.classList.add('js');</script>
@@ -307,6 +318,7 @@
       <a href="#soiree">Sets</a>
       <a href="#points-cue">Cue points</a>
       <a href="#installation">Install</a>
+      <a href="#aide">Help</a>
     </div>
     <a class="langue" href="../" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
     <a class="cta" href="https://github.com/djcapniice/capdj/releases/latest/download/CapDJ.dmg">Download</a>
@@ -480,7 +492,7 @@
   <div class="centre">
     <p class="etiquette apparait">Install</p>
     <h2 class="apparait">Ready in <span class="rose">two minutes.</span></h2>
-    <p class="chapo apparait d1">Free, no account, no subscription. Your music and your sets stay on your computer. CAP DJ only goes online when you click “Check for updates”.</p>
+    <p class="chapo apparait d1">Free, no account, no subscription. Your music and your sets stay on your computer.</p>
   </div>
   <h3 class="systeme apparait">On Mac</h3>
   <div class="etapes">
@@ -499,6 +511,18 @@
   </div>
   <p class="remarque apparait">This trial version has the same features as the Mac one: co-pilot, pre-listening, energy, cue points, set planning and clean-up. It needs 64-bit Windows 10 or 11.</p>
   <div class="actions apparait"><a class="cta second" href="https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip">Download the Windows trial</a></div>
+</section>
+
+<section id="aide">
+  <div class="centre">
+    <p class="etiquette apparait">Privacy and help</p>
+    <h2 class="apparait">Your music<br><span class="rose">stays with you.</span></h2>
+  </div>
+  <dl class="aide">
+    <div class="apparait"><dt>Nothing is sent</dt><dd><p>CAP DJ reads your library and your tracks on your computer, and sends them nowhere. No account, no ads, no statistics.</p><p>It only goes online when you click “Check for updates”.</p></dd></div>
+    <div class="apparait"><dt>Keep a copy of your music</dt><dd><p>Cue points are written into your tracks. CAP DJ keeps your earlier cues, but not a copy of your files: before you start, copy your music to another disk.</p><p>Try a single track first, and check it in Serato.</p></dd></div>
+    <div class="apparait"><dt>Something isn't working?</dt><dd><p>In CAP DJ, open “Libraries”, then “Copy report”. Paste it into your message and say what you were doing. It contains no titles and no names.</p><a class="cta second" href="https://github.com/djcapniice/capdj/issues/new?title=I%20need%20help&amp;body=Mac%20or%20Windows%3A%0ADJ%20software%3A%0AWhat%20I%20was%20doing%3A%0AWhat%20happened%3A%0A%0ACapDJ%20report%20%28Libraries%20%E2%80%BA%20Copy%20report%29%2C%20paste%20it%20here%3A%0A">Get help</a><small>Messages are public and need a free GitHub account.</small></dd></div>
+  </dl>
 </section>
 
 <section class="fin">

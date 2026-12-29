@@ -210,6 +210,16 @@
   .systeme span { font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--rose); border: 1px solid rgba(255,55,95,.45); border-radius: 980px; padding: 4px 12px; margin-left: 8px; vertical-align: middle; }
   .remarque { max-width: 720px; margin: 34px auto 0; text-align: center; color: var(--faible); font-size: 14px; }
 
+  /* Aide : des lignes fines, un sujet par ligne */
+  .aide { max-width: 940px; margin: 64px auto 0; padding: 0; }
+  .aide > div { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding: 34px 0; border-top: 1px solid var(--filet); }
+  .aide > div:last-child { border-bottom: 1px solid var(--filet); }
+  .aide dt { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+  .aide dd { margin: 0; color: var(--gris); font-size: 17px; line-height: 1.5; }
+  .aide dd p { margin: 0 0 12px; } .aide dd p:last-child { margin: 0; }
+  .aide .cta { margin: 10px 0 14px; font-size: 16px; padding: 12px 24px; }
+  .aide small { display: block; font-size: 14px; color: var(--faible); }
+
   /* Fin */
   .fin { text-align: center; overflow: hidden; }
   .fin .halo { position: absolute; left: 50%; top: 50%; width: 900px; height: 520px; transform: translate(-50%, -50%); filter: blur(110px); opacity: .32; pointer-events: none;
@@ -287,6 +297,7 @@
     .tuile, .tuile.moitie { grid-column: span 1; padding: 28px 24px; }
     .tuile .compteur { font-size: 84px; }
     .etapes { grid-template-columns: 1fr; }
+    .aide > div { grid-template-columns: 1fr; gap: 10px; padding: 26px 0; }
   }
 </style>
 <script>document.documentElement.classList.add('js');</script>
@@ -307,6 +318,7 @@
       <a href="#soiree">Soirée</a>
       <a href="#points-cue">Points Cue</a>
       <a href="#installation">Installation</a>
+      <a href="#aide">Aide</a>
     </div>
     <a class="langue" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
     <a class="cta" href="https://github.com/djcapniice/capdj/releases/latest/download/CapDJ.dmg">Télécharger</a>
@@ -480,7 +492,7 @@
   <div class="centre">
     <p class="etiquette apparait">Installation</p>
     <h2 class="apparait">Prêt en <span class="rose">deux minutes.</span></h2>
-    <p class="chapo apparait d1">Gratuit, sans compte et sans abonnement. Votre musique et vos soirées restent sur votre ordinateur. CAP DJ ne va sur Internet que si vous cliquez sur « Vérifier les mises à jour ».</p>
+    <p class="chapo apparait d1">Gratuit, sans compte et sans abonnement. Votre musique et vos soirées restent sur votre ordinateur.</p>
   </div>
   <h3 class="systeme apparait">Sur Mac</h3>
   <div class="etapes">
@@ -499,6 +511,18 @@
   </div>
   <p class="remarque apparait">Cette version d'essai a les mêmes fonctions que celle du Mac : copilote, préécoute, énergie, points Cue, préparation de soirée et ménage. Il faut Windows 10 ou 11 en 64 bits.</p>
   <div class="actions apparait"><a class="cta second" href="https://github.com/djcapniice/capdj/releases/download/windows-essai/CapDJ-Windows.zip">Télécharger l'essai pour Windows</a></div>
+</section>
+
+<section id="aide">
+  <div class="centre">
+    <p class="etiquette apparait">Confidentialité et aide</p>
+    <h2 class="apparait">Votre musique<br><span class="rose">reste chez vous.</span></h2>
+  </div>
+  <dl class="aide">
+    <div class="apparait"><dt>Rien n'est envoyé</dt><dd><p>CAP DJ lit votre bibliothèque et vos morceaux sur votre ordinateur, et ne les envoie nulle part. Pas de compte, pas de publicité, pas de statistiques.</p><p>Il ne va sur Internet que si vous cliquez sur « Vérifier les mises à jour ».</p></dd></div>
+    <div class="apparait"><dt>Gardez une copie de votre musique</dt><dd><p>Les points Cue s'écrivent dans vos morceaux. CAP DJ garde vos anciens Cue, mais pas une copie de vos fichiers : avant de commencer, copiez votre musique sur un autre disque.</p><p>Essayez d'abord sur un seul titre, et vérifiez-le dans Serato.</p></dd></div>
+    <div class="apparait"><dt>Quelque chose ne marche pas ?</dt><dd><p>Dans CAP DJ, ouvrez « Bibliothèques », puis « Copier le rapport ». Collez-le dans votre message et dites ce que vous faisiez. Il ne contient ni titres ni noms.</p><a class="cta second" href="https://github.com/djcapniice/capdj/issues/new?title=Besoin%20d%27aide&amp;body=Mac%20ou%20Windows%20%3A%0ALogiciel%20DJ%20%3A%0ACe%20que%20je%20faisais%20%3A%0ACe%20qui%20s%27est%20pass%C3%A9%20%3A%0A%0ARapport%20de%20CapDJ%20%28Biblioth%C3%A8ques%20%E2%80%BA%20Copier%20le%20rapport%29%2C%20%C3%A0%20coller%20ici%20%3A%0A">Demander de l'aide</a><small>Les messages sont publics et demandent un compte GitHub gratuit.</small></dd></div>
+  </dl>
 </section>
 
 <section class="fin">
