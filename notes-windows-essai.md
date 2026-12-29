@@ -13,7 +13,7 @@
 
 Gardez une copie de votre musique sur un autre disque avant d'écrire des Cue. Pour les points Cue, commencez par **un seul morceau**, de préférence une copie, et vérifiez-le dans Serato avant d'en valider plusieurs.
 
-Vous aviez un essai précédent ? Ouvrez simplement le nouveau : il propose de prendre la place de l'ancien. Vos réglages et vos Cue sont conservés.
+Vous aviez un essai précédent ? Quittez CapDJ (clic droit sur son icône près de l'horloge › « Quitter CapDJ »), puis remplacez le dossier. Vos réglages et vos Cue sont conservés.
 
 ### Installer
 1. Téléchargez **CapDJ-Windows.zip** ci-dessous, clic droit › « Extraire tout », et rangez le dossier CapDJ dans Documents.
@@ -45,7 +45,7 @@ La version pour Mac est [ici](https://github.com/djcapniice/capdj/releases/lates
 
 Keep a copy of your music on another disk before writing cues. For cue points, start with **one track**, ideally a copy, and check it in Serato before approving several.
 
-Already have an earlier trial? Just open the new one: it offers to take the old one's place. Your settings and cues are kept.
+Already have an earlier trial? Quit CapDJ (right-click its icon near the clock › “Quit CapDJ”), then replace the folder. Your settings and cues are kept.
 
 ### Install
 1. Download **CapDJ-Windows.zip** below, right-click › “Extract All”, and keep the CapDJ folder in Documents.
