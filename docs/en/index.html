@@ -84,7 +84,7 @@
   .actions .lien { font-size: 18px; }
   .petit { font-size: 13px; color: var(--faible); margin-top: 20px; letter-spacing: 0; }
 
-  /* Le film : sur ordinateur il démarre sans le son ; sur téléphone il attend qu'on le lance */
+  /* Le film : il démarre tout seul partout, sans le son (les navigateurs l'exigent), et tourne en boucle */
   .film { position: relative; z-index: 2; width: min(1120px, 100%); margin-top: 64px; aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #000;
           scroll-margin-top: 76px; box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 50px 140px rgba(0,0,0,.7); }
   .film video { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -302,6 +302,10 @@
     .actions .cta, .actions .lien { font-size: 17px; }
     .film { margin-top: 40px; border-radius: 16px; }
     .film:not(.coin) .lancer span { font-size: 16px; padding: 12px 22px 12px 18px; }
+    /* Sur un petit écran, le son et la pause sont deux petites icônes */
+    .film.coin .lancer { padding: 8px 9px; } .film.muet .lancer { padding-right: 46px; }
+    .film.coin .lancer span { width: 32px; height: 32px; padding: 0; gap: 0; font-size: 0; justify-content: center; }
+    .film .arret { width: 32px; height: 32px; right: 9px; bottom: 8px; }
     .platine { margin-top: 46px; }
     .lecture { grid-template-columns: minmax(0, 1fr) auto; gap: 14px; padding: 18px; }
     .bouton-lecture { display: none; }
@@ -370,7 +374,7 @@
   </div>
 
   <div class="film apparait d3" id="film">
-    <video controls playsinline preload="none" poster="../video/capdj-teaser-en.jpg" aria-label="The CAP DJ film, 30 seconds, music only, no voice: DJs play in clubs while CAP DJ suggests the next track, sets the cue points and plans the night.">
+    <video autoplay muted loop playsinline controls preload="auto" poster="../video/capdj-teaser-en.jpg" aria-label="The CAP DJ film, 30 seconds, music only, no voice: DJs play in clubs while CAP DJ suggests the next track, sets the cue points and plans the night.">
       <source src="../video/capdj-teaser-en-720.mp4" type="video/mp4" media="(max-width: 734px)">
       <source src="../video/capdj-teaser-en.mp4" type="video/mp4">
     </video>
@@ -608,22 +612,24 @@
       film.classList.toggle('muet', nom === 'muet'); film.classList.toggle('son', nom === 'son'); film.classList.toggle('coin', nom !== 'attente'); v.controls = nom === 'son';
       lancer.innerHTML = '<span>' + (nom === 'muet' ? SON + 'Watch with sound' : LIRE + (nom === 'fin' ? 'Watch again' : 'Watch the film')) + '</span>';
     }
-    etat('attente');
     lancer.addEventListener('click', function () {
-      stop = true; v.muted = false; if (v.readyState) v.currentTime = 0;
+      stop = true; v.muted = false; v.loop = false; if (v.readyState) v.currentTime = 0;
       etat('son'); v.focus({ preventScroll: true });
       var p = v.play(); if (p) p.catch(function () { if (v.paused) etat('attente'); });
     });
     arret.addEventListener('click', function () { stop = true; v.pause(); etat('pause'); lancer.focus({ preventScroll: true }); });
     v.addEventListener('ended', function () { stop = true; etat('fin'); });
-    // Départ sans le son : seulement sur grand écran, et jamais si l'économie de données ou la réduction des animations est demandée.
-    var reseau = navigator.connection;
-    if (calme || !window.matchMedia('(min-width: 735px)').matches || (reseau && reseau.saveData) || !('IntersectionObserver' in window)) return;
-    new IntersectionObserver(function (es) {
+    // Seule exception au départ automatique : le visiteur qui a demandé à son appareil de réduire les animations.
+    if (calme) { stop = true; v.autoplay = false; v.pause(); etat('attente'); return; }
+    etat('muet');
+    function jouer() {
       if (stop) return;
-      if (es[es.length - 1].intersectionRatio >= .5) { v.muted = true; var p = v.play(); if (p) p.then(function () { if (!stop) etat('muet'); }, function () { if (!stop) etat('attente'); }); }
-      else if (!v.paused) v.pause();
-    }, { threshold: [0, .5] }).observe(film);
+      v.muted = true; var p = v.play();
+      // Refusé par l'appareil (batterie faible, économie de données) : on montre le grand bouton.
+      if (p) p.then(function () { if (!stop) etat('muet'); }, function (e) { if (!stop && e.name === 'NotAllowedError') etat('attente'); });
+    }
+    jouer();
+    surEcran(film, function (vu) { if (vu) jouer(); else if (!stop) v.pause(); });
   })();
 
   // ---------- Outils ----------
