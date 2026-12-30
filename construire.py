@@ -37,7 +37,7 @@ vue_fin, vue_epais = boite(fin_c, fin_cercles), boite(ep_c, ep_cercles)
 
 # Grand logo de l'ouverture : le trait se dessine (masque qui suit la ligne centrale), puis le point apparaît.
 (a, b, c) = fin_cercles
-anime = (f'<svg viewBox="{vue_fin}" aria-hidden="true"><defs><mask id="masque-trace" maskUnits="userSpaceOnUse">'
+anime = (f'<svg viewBox="{vue_fin}" aria-hidden="true"><defs><mask id="masque-trace" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="200">'
          f'<path class="trace-masque" d="{fin_centre}" pathLength="1" fill="none" stroke="#fff" stroke-width="18" '
          f'stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1"/></mask></defs>'
          f'<g mask="url(#masque-trace)" fill="currentColor"><path d="{fin_c}"/>'
