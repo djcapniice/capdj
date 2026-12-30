@@ -84,6 +84,30 @@
   .actions .lien { font-size: 18px; }
   .petit { font-size: 13px; color: var(--faible); margin-top: 20px; letter-spacing: 0; }
 
+  /* Le film : sur ordinateur il démarre sans le son ; sur téléphone il attend qu'on le lance */
+  .film { position: relative; z-index: 2; width: min(1120px, 100%); margin-top: 64px; aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #000;
+          scroll-margin-top: 76px; box-shadow: 0 0 0 1px rgba(255,255,255,.1), 0 50px 140px rgba(0,0,0,.7); }
+  .film video { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .film button { font: inherit; color: #fff; border: 0; cursor: pointer; }
+  .film button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .film .lancer { position: absolute; inset: 0; width: 100%; background: transparent; display: grid; place-items: center; }
+  .film .lancer:focus-visible { outline-offset: -6px; border-radius: 24px; }
+  .film .lancer span { display: inline-flex; align-items: center; gap: 12px; padding: 16px 28px 16px 24px; border-radius: 980px; font-size: 18px; font-weight: 600;
+                       background: rgba(20,20,22,.62); backdrop-filter: saturate(160%) blur(18px); -webkit-backdrop-filter: saturate(160%) blur(18px);
+                       transition: background .25s, transform .25s ease; }
+  .film .lancer:hover span { background: var(--rose); transform: scale(1.03); }
+  .film .lancer svg { width: 20px; height: 20px; }
+  /* Pendant et après le film, le bouton va dans le coin : au centre il couvrirait les phrases et le logo */
+  .film.coin .lancer { place-items: end; padding: 11px 14px; }
+  .film.muet .lancer { padding-right: 56px; }
+  .film.coin .lancer span { font-size: 13px; height: 34px; padding: 0 15px 0 11px; gap: 7px; }
+  .film.coin .lancer svg { width: 16px; height: 16px; }
+  .film .arret { position: absolute; right: 14px; bottom: 11px; width: 34px; height: 34px; border-radius: 50%; display: none; place-items: center; padding: 0;
+                 background: rgba(20,20,22,.62); backdrop-filter: saturate(160%) blur(18px); -webkit-backdrop-filter: saturate(160%) blur(18px); }
+  .film .arret svg { width: 14px; height: 14px; }
+  .film.muet .arret { display: grid; }
+  .film.son .lancer { display: none; }
+
   /* La platine (d'après la charte : fenêtre sombre, onde grise, tête de lecture rose) */
   .platine { position: relative; z-index: 2; width: min(1000px, 100%); margin-top: 70px; }
   .fenetre { border-radius: 22px; background: #1c1c1e; border: 1px solid rgba(255,255,255,.08); overflow: hidden;
@@ -276,6 +300,8 @@
     .hero { padding: 104px 16px 40px; min-height: auto; }
     h1 { font-size: 60px; } .slogan { font-size: 28px; } .chapo { font-size: 18px; }
     .actions .cta, .actions .lien { font-size: 17px; }
+    .film { margin-top: 40px; border-radius: 16px; }
+    .film:not(.coin) .lancer span { font-size: 16px; padding: 12px 22px 12px 18px; }
     .platine { margin-top: 46px; }
     .lecture { grid-template-columns: minmax(0, 1fr) auto; gap: 14px; padding: 18px; }
     .bouton-lecture { display: none; }
@@ -341,6 +367,13 @@
       <a class="lien" href="#copilote">Voir comment ça marche ›</a>
     </div>
     <p class="petit apparait d3">par DJ Cap Niice · macOS 12 ou plus récent, Apple Silicon et Intel · Windows 10 et 11</p>
+  </div>
+
+  <div class="film apparait d3" id="film">
+    <video controls playsinline preload="none" poster="video/capdj-teaser-fr.jpg" aria-label="Le film de CAP DJ, 30 secondes, en musique et sans voix : des DJ mixent en club, CAP DJ propose le prochain morceau, place les points Cue et prépare la soirée.">
+      <source src="video/capdj-teaser-fr-720.mp4" type="video/mp4" media="(max-width: 734px)">
+      <source src="video/capdj-teaser-fr.mp4" type="video/mp4">
+    </video>
   </div>
 
   <div class="platine apparait d3">
@@ -560,6 +593,38 @@
     }, { threshold: 0.12 });
     blocs.forEach(function (b) { obs.observe(b); });
   } else { blocs.forEach(function (b) { b.classList.add('visible'); }); }
+
+  // ---------- Le film ----------
+  (function () {
+    var film = document.getElementById('film'), v = film.querySelector('video');
+    var LIRE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg>';
+    var SON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></svg>';
+    var lancer = document.createElement('button'), arret = document.createElement('button'), stop = false;
+    lancer.type = arret.type = 'button'; lancer.className = 'lancer'; arret.className = 'arret';
+    arret.setAttribute('aria-label', 'Mettre le film en pause');
+    arret.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>';
+    v.controls = false; film.appendChild(lancer); film.appendChild(arret);
+    function etat(nom) {
+      film.classList.toggle('muet', nom === 'muet'); film.classList.toggle('son', nom === 'son'); film.classList.toggle('coin', nom !== 'attente'); v.controls = nom === 'son';
+      lancer.innerHTML = '<span>' + (nom === 'muet' ? SON + 'Voir avec le son' : LIRE + (nom === 'fin' ? 'Revoir le film' : 'Voir le film')) + '</span>';
+    }
+    etat('attente');
+    lancer.addEventListener('click', function () {
+      stop = true; v.muted = false; if (v.readyState) v.currentTime = 0;
+      etat('son'); v.focus({ preventScroll: true });
+      var p = v.play(); if (p) p.catch(function () { if (v.paused) etat('attente'); });
+    });
+    arret.addEventListener('click', function () { stop = true; v.pause(); etat('pause'); lancer.focus({ preventScroll: true }); });
+    v.addEventListener('ended', function () { stop = true; etat('fin'); });
+    // Départ sans le son : seulement sur grand écran, et jamais si l'économie de données ou la réduction des animations est demandée.
+    var reseau = navigator.connection;
+    if (calme || !window.matchMedia('(min-width: 735px)').matches || (reseau && reseau.saveData) || !('IntersectionObserver' in window)) return;
+    new IntersectionObserver(function (es) {
+      if (stop) return;
+      if (es[es.length - 1].intersectionRatio >= .5) { v.muted = true; var p = v.play(); if (p) p.then(function () { if (!stop) etat('muet'); }, function () { if (!stop) etat('attente'); }); }
+      else if (!v.paused) v.pause();
+    }, { threshold: [0, .5] }).observe(film);
+  })();
 
   // ---------- Outils ----------
   function preparer(c) {
